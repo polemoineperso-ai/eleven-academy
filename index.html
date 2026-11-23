@@ -868,6 +868,44 @@ body.has-arb #app::after { content: ""; display: block; height: 64px; }
 .hero-sub { margin: 8px 0 0; font-size: 14.5px; color: var(--fg-2); max-width: 52ch; }
 .hero-hello { margin: 8px 0 0; font-size: 13px; color: var(--fg-3); }
 .side-card { display: flex; flex-direction: column; gap: 12px; }
+/* Classement de la semaine : tableau de championnat, chiffres de tableau d'affichage */
+.clt-mini { list-style: none; margin: 0; padding: 0; }
+.clt-mini li { display: grid; grid-template-columns: 30px minmax(0, 1fr) auto auto; align-items: center; gap: 4px 10px; min-height: 48px; padding: 6px 10px; border-bottom: 1px solid var(--line); }
+.clt-mini li:first-child { border-top: 1px solid var(--line); }
+.clt-mini li.moi, .clt tr.moi > * { background: var(--turf); }
+.clt-rg { font-weight: 900; font-style: italic; font-size: 20px; line-height: 1; font-variant-numeric: tabular-nums; color: var(--chalk); }
+.clt-rg.or, .clt td.rg.or { color: var(--gold); }
+.clt-nom { font-weight: 700; font-size: 16px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.clt-pts { font-weight: 800; font-style: italic; font-size: 19px; text-align: right; }
+.clt-u { font-size: 12.5px; font-style: normal; font-weight: 600; color: var(--fg-2); }
+.evo { display: inline-flex; align-items: center; }
+.evo svg { width: 16px; height: 16px; stroke-width: 2.4; }
+.evo.up { color: var(--green); }
+.evo.down { color: var(--fg-3); }
+.clt { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.clt th, .clt td { padding: 12px 6px; text-align: right; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.clt thead th { padding: 0 6px 8px; font-size: 12.5px; font-weight: 600; color: var(--fg-3); }
+.clt thead th.l { text-align: left; }
+.clt thead th:nth-child(3), .clt thead th:last-child { padding-right: 10px; }
+.clt abbr { text-decoration: none; cursor: help; }
+.clt tbody td { font-size: 15px; font-weight: 600; color: var(--fg-2); }
+.clt td.rg { width: 34px; text-align: left; padding-left: 10px; font-weight: 900; font-style: italic; font-size: 22px; line-height: 1; color: var(--chalk); }
+.clt th.nom { text-align: left; font-weight: 700; font-size: 16px; color: var(--chalk); width: 100%; }
+.clt .nom-l { display: flex; align-items: center; gap: 6px; }
+.clt td.pts { font-weight: 800; font-style: italic; font-size: 21px; color: var(--chalk); padding-right: 10px; }
+.clt td:last-child { padding-right: 10px; }
+.clt .sur { color: var(--fg-3); font-weight: 500; }
+.forme { display: flex; gap: 3px; margin-top: 7px; }
+.forme i { width: 14px; height: 5px; border-radius: 999px; background: transparent; box-shadow: inset 0 0 0 1px var(--fg-3); }
+.forme i.on { background: var(--green); box-shadow: none; }
+.clt-note { margin: 0; font-weight: 600; }
+.clt-voir { white-space: nowrap; }
+.clt-leg { margin: 0; line-height: 1.6; }
+.clt-bareme { list-style: none; margin: 0; padding: 0; }
+.clt-bareme li { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.clt-bareme li:first-child { border-top: 1px solid var(--line); }
+.clt-bareme b { font-weight: 800; font-style: italic; color: var(--green); }
+.link-btn.inline { display: inline; min-height: 0; padding: 0; font-size: inherit; }
 .home > .match { order: 1; }
 .home > .dom { order: 2; }
 .home > .home-side { order: 3; }
@@ -930,6 +968,8 @@ body.has-arb #app::after { content: ""; display: block; height: 64px; }
     check: '<path d="m5 12.5 4.5 4.5L19 7.5"/>',
     x: '<path d="M6 6l12 12M18 6 6 18"/>',
     chevron: '<path d="m9 5 7 7-7 7"/>',
+    up: '<path d="m6 15 6-6 6 6"/>',
+    down: '<path d="m6 9 6 6 6-6"/>',
     back: '<path d="m15 5-7 7 7 7"/>',
     play: '<path d="M7 4.5v15l12.5-7.5z"/>',
     flag: '<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>',
@@ -1219,7 +1259,7 @@ body.has-arb #app::after { content: ""; display: block; height: 64px; }
     a.due = a.box >= 6 ? addDays(t, 60) : addDays(t, INTERVALS[a.box] || 1);
     S.progress.answers[q.id] = a;
     S.progress.total++; if (right) S.progress.right++;
-    S.progress.xp += right ? 10 : 2;
+    gagner(right ? 10 : 2);
     S.session?.results.push({ id: q.id, choice, right });
     save();
     return right;
@@ -1229,7 +1269,7 @@ body.has-arb #app::after { content: ""; display: block; height: 64px; }
     const right = s.results.filter((r) => r.right).length; const total = s.results.length;
     const before = division(S.progress.xp).cur.name;
     const bonus = total ? 20 + (right === total ? 30 : 0) : 0;
-    S.progress.xp += bonus;
+    gagner(bonus);
     const st = bumpStreak(t);
     S.progress.sessions.unshift({ date: t, kind: s.kind, label: s.label, right, total });
     noteActivite(t, "m");
@@ -1462,6 +1502,7 @@ body.has-arb #app::after { content: ""; display: block; height: 64px; }
         <div class="bar gold" role="progressbar" aria-valuenow="${dv.pct}" aria-valuemin="0" aria-valuemax="100" aria-label="Progression vers la division suivante"><i style="width:${dv.pct}%"></i></div>
       </section>
       ${semaineCard() || leconCard()}
+      ${classementCard()}
       ${newsCard()}
       ${next ? `<section class="side-card" aria-labelledby="nt-t"><div class="sec-head"><h2 class="h-sec" id="nt-t">Prochain trophée</h2><button class="link-btn" data-go="progress">Armoire</button></div>
         <div class="cabinet"><div class="trophy"><span class="trophy-mark">${next.t.mark()}</span><span style="min-width:0"><b>${esc(next.t.name)}</b><span class="row-sub">${esc(next.t.desc)}</span></span><span class="trophy-val">${esc(next.pr.label)}</span><span class="bar" aria-hidden="true"><i style="width:${next.pr.pct}%"></i></span></div></div></section>` : ""}
@@ -2004,11 +2045,13 @@ body.has-arb #app::after { content: ""; display: block; height: 64px; }
   const leconsPleines = (dom) => { const m = leconsOf(dom); return !!m && m.parties.every((p) => p.lecons.every((l) => l.dispo)); };
   const leconDeQ = (qid) => { for (const m of S.content?.lecons || []) for (const [id, L] of Object.entries(m.contenu)) if (L.questions.includes(qid)) return id; return null; };
   /* Journal d'activité : nombre de leçons (l) et de matchs (m) par jour, pour le programme et le suivi */
-  function noteActivite(t, k) {
+  function noteActivite(t, k, n = 1) {
     const a = (S.progress.activite ||= {}), j = (a[t] ||= {});
-    j[k] = (j[k] || 0) + 1;
+    j[k] = (j[k] || 0) + n;
     const cles = Object.keys(a).sort(); while (cles.length > 120) delete a[cles.shift()];
   }
+  /* Tout gain de points passe ici : le total (divisions) et le journal du jour (classement de la semaine) */
+  function gagner(n) { if (!n) return; S.progress.xp += n; noteActivite(today(), "p", n); }
   const lundi = (iso) => { const d = new Date(iso + "T12:00:00"), w = (d.getDay() + 6) % 7; return addDays(iso, -w); };
   const FIN_LECONS = "2027-05-31"; /* finir les leçons fin mai, puis cinq mois de matchs et d'examens blancs */
   const etatDe = (p, id) => {
@@ -2037,6 +2080,101 @@ body.has-arb #app::after { content: ""; display: block; height: 64px; }
     const sem = { debut, ids, obj: ids.length };
     if (p === S.progress && ids.length) { S.progress.semaine = sem; save(); }
     return sem;
+  }
+  /* ---------- Classement de la semaine : prénom et chiffres de la semaine, remis à zéro chaque lundi ---------- */
+  const enClassement = () => S.progress?.settings?.classement !== false;
+  function chiffresSemaine(p, debut, t) {
+    const act = p.activite || {}, fin = addDays(debut, 6);
+    const jours = Object.keys(act).filter((d) => d >= debut && d <= fin);
+    const avant = Object.keys(act).filter((d) => d >= addDays(debut, -7) && d < debut);
+    const lecons = Object.values(p.lecons || {}).map((v) => (typeof v === "object" ? v.d : v)).filter((d) => d && d >= debut && d <= fin).length;
+    return { pts: jours.reduce((n, d) => n + (act[d].p || 0), 0), pts_avant: avant.reduce((n, d) => n + (act[d].p || 0), 0), jours: jours.length, lecons,
+      objectif: p.semaine?.debut === debut ? (p.semaine.ids || []).length : 0, forme: [4, 3, 2, 1, 0].map((k) => (act[addDays(t, -k)] ? "1" : "0")).join("") };
+  }
+  async function loadClassement(force) {
+    const C0 = S.classement;
+    if (!S.sb || !S.uid || !enClassement() || C0?.loading || (!force && C0?.at && Date.now() - C0.at < 60000)) return;
+    S.classement = Object.assign({}, C0, { loading: true });
+    const t = today();
+    try {
+      const r = await S.sb.rpc("classement_semaine", { debut: lundi(t), jour: t });
+      if (r.error) throw r.error;
+      S.classement = { at: Date.now(), rows: r.data || [] };
+    } catch (e) { S.classement = { at: Date.now(), err: String(e?.message || e) }; }
+    if (["home", "classement"].includes(S.view)) render();
+  }
+  /* Lignes classées ; la sienne est recalculée sur la progression locale, plus fraîche que la base */
+  function classement() {
+    const C0 = S.classement; if (!C0?.rows) return null;
+    const t = today(), debut = lundi(t);
+    const rows = C0.rows.map((x) => (x.moi ? Object.assign({}, x, chiffresSemaine(S.progress, debut, t)) : x));
+    if (!rows.some((x) => x.moi) && enClassement()) rows.push(Object.assign({ prenom: "Toi", moi: true }, chiffresSemaine(S.progress, debut, t)));
+    rows.sort((a, b) => b.pts - a.pts || b.jours - a.jours || b.lecons - a.lecons || a.prenom.localeCompare(b.prenom, "fr"));
+    const avantCompte = rows.some((x) => x.pts_avant > 0);
+    rows.forEach((x) => {
+      x.rang = 1 + rows.filter((y) => y.pts > x.pts).length;
+      x.rangAvant = avantCompte ? 1 + rows.filter((y) => y.pts_avant > x.pts_avant).length : null;
+    });
+    return rows;
+  }
+  function evo(x) {
+    if (x.rangAvant == null || x.rangAvant === x.rang) return "";
+    const n = Math.abs(x.rangAvant - x.rang), up = x.rangAvant > x.rang;
+    return `<span class="evo ${up ? "up" : "down"}">${icon(up ? "up" : "down")}<span class="sr-only">${up ? "monte" : "descend"} de ${n} place${n > 1 ? "s" : ""}</span></span>`;
+  }
+  const formeBar = (f) => { const n = [...f].filter((c) => c === "1").length;
+    return `<span class="forme" aria-hidden="true">${[...f].map((c) => `<i${c === "1" ? ' class="on"' : ""}></i>`).join("")}</span>`; };
+  const nomClt = (x) => (x.moi ? "Toi" : x.prenom);
+  function classementCard() {
+    if (!enClassement()) return "";
+    loadClassement();
+    const rows = classement(); if (!rows || rows.length < 2) return "";
+    const moi = rows.find((x) => x.moi), top = rows.slice(0, 3);
+    if (moi && !top.includes(moi)) top.push(moi);
+    const zero = rows.every((x) => !x.pts);
+    return `<section class="side-card clt-card" aria-labelledby="clt-t">
+      <div class="sec-head"><h2 class="h-sec" id="clt-t">Classement de la semaine</h2><button class="link-btn clt-voir" data-go="classement">Tableau complet</button></div>
+      <ol class="clt-mini">${top.map((x) => `<li class="${x.moi ? "moi" : ""}"><span class="clt-rg${x.rang === 1 && x.pts ? " or" : ""}">${x.rang}</span><span class="clt-nom">${esc(nomClt(x))}</span>${evo(x)}<span class="clt-pts num">${fmt(x.pts)}<span class="clt-u"> pts</span></span></li>`).join("")}</ol>
+      <p class="tiny muted" style="margin:0">${zero ? "Début de saison : tout le monde part de 0. Chaque bonne réponse compte." : "Remis à zéro chaque lundi."}</p>
+    </section>`;
+  }
+  function vClassement() {
+    const t = today(), debut = lundi(t), jour = (iso) => new Date(iso + "T12:00:00").toLocaleDateString("fr-FR", { weekday: "short", day: "numeric", month: "short" });
+    const tete = `<div class="stack" style="gap:6px"><button class="link-btn" data-go="home" style="align-self:flex-start">${icon("back")} Accueil</button>
+      <h1 class="h-screen">Classement de la semaine</h1>
+      <p class="muted small" style="margin:0">Du ${esc(jour(debut))} au ${esc(jour(addDays(debut, 6)))} · les points repartent de zéro chaque lundi</p></div>`;
+    const reglage = `<p class="small muted" style="margin:0">Tu peux te retirer du classement dans <button class="link-btn inline" data-go="me" data-anchor="set-t">Mon espace, Réglages</button>.</p>`;
+    if (!enClassement()) return `${header()}<main class="screen narrow">${tete}<p>Tu ne participes pas au classement : ton prénom et tes points ne sont pas visibles des autres, et tu ne vois pas les leurs.</p><p class="small muted" style="margin:0">Pour y revenir : <button class="link-btn inline" data-go="me" data-anchor="set-t">Mon espace, Réglages</button>.</p></main>`;
+    loadClassement(!S.classement?.loading && (!S.classement?.at || Date.now() - S.classement.at > 15000));
+    const C0 = S.classement || {}, rows = classement();
+    if (C0.err) return `${header()}<main class="screen narrow">${tete}<p class="muted">${S.canEdit ? "Le classement n'est pas encore activé : la fonction Supabase n'est pas en place (fichier supabase/classement.sql)." : "Le classement n'est pas disponible pour l'instant. Réessaie un peu plus tard."}</p><button class="btn btn-ghost" data-act="clt-retry" style="align-self:flex-start">${icon("refresh")}Réessayer</button></main>`;
+    if (!rows) return `${header()}<main class="screen narrow">${tete}<p class="muted">Chargement…</p></main>`;
+    const zero = rows.every((x) => !x.pts);
+    const table = `<table class="clt">
+      <caption class="sr-only">Classement de la semaine : rang, apprenant, points, jours de séance et leçons faites</caption>
+      <thead><tr><th scope="col" class="l"><span class="sr-only">Rang</span></th><th scope="col" class="l">Apprenant</th><th scope="col"><abbr title="Points de la semaine" aria-hidden="true">Pts</abbr><span class="sr-only">Points de la semaine</span></th><th scope="col"><abbr title="Jours de séance" aria-hidden="true">J.</abbr><span class="sr-only">Jours de séance</span></th><th scope="col"><abbr title="Leçons faites" aria-hidden="true">L.</abbr><span class="sr-only">Leçons faites</span></th></tr></thead>
+      <tbody>${rows.map((x) => `<tr class="${x.moi ? "moi" : ""}">
+        <td class="rg${x.rang === 1 && x.pts ? " or" : ""}">${x.rang}</td>
+        <th scope="row" class="nom"><span class="nom-l">${esc(nomClt(x))}${evo(x)}</span>${formeBar(x.forme || "00000")}</th>
+        <td class="pts">${fmt(x.pts)}</td><td>${x.jours}<span class="sr-only">, forme : ${[...(x.forme || "")].filter((c) => c === "1").length} jours de séance sur les 5 derniers</span></td><td>${x.lecons}${x.objectif ? `<span class="sur">/${x.objectif}</span>` : ""}</td></tr>`).join("")}</tbody></table>`;
+    return `${header()}<main class="screen narrow">${tete}
+      ${zero ? `<p class="clt-note">Début de saison : tout le monde part de 0. Le premier point de la semaine se gagne à la première bonne réponse.</p>` : ""}
+      ${table}
+      <p class="tiny muted clt-leg"><b>Pts</b> : points gagnés cette semaine. <b>J.</b> : jours avec au moins une séance. <b>L.</b> : leçons faites, sur l'objectif de ta semaine. <b>Forme</b> : les 5 derniers jours, une barre verte par jour de séance.</p>
+      <section class="sec" aria-labelledby="clt-pts-t"><h2 class="h-sec" id="clt-pts-t">Comment marquer des points</h2>
+        <ul class="clt-bareme">
+          <li><span>Bonne réponse, en match ou en leçon</span><b class="num">+10</b></li>
+          <li><span>Réponse fausse : l'effort compte aussi</span><b class="num">+2</b></li>
+          <li><span>Match terminé</span><b class="num">+20</b></li>
+          <li><span>Match sans faute, en plus</span><b class="num">+30</b></li>
+          <li><span>Leçon terminée pour la première fois</span><b class="num">+10</b></li>
+          <li><span>Leçon « À revoir » rattrapée</span><b class="num">+5</b></li>
+          <li><span>Cours lu pour la première fois</span><b class="num">+20</b></li>
+        </ul>
+      </section>
+      <p class="small muted" style="margin:0">Les autres ne voient que ton prénom et ces chiffres, jamais tes réponses ni tes erreurs.</p>
+      ${reglage}
+    </main>`;
   }
   function semaineCard() {
     if (!S.content?.lecons?.length) return "";
@@ -2753,6 +2891,7 @@ body.has-arb #app::after { content: ""; display: block; height: 64px; }
         <div class="setting"><label for="s-sheet"><b>Feuilles de lecture claires</b><span class="tiny">Fiches et articles sur fond clair.</span></label><input type="checkbox" class="switch" id="s-sheet" data-set="lightSheets" ${st.lightSheets ? "checked" : ""}></div>
         <div class="setting"><label for="s-mail-dim"><b>E-mail du dimanche</b><span class="tiny">Ton bilan de la semaine et le programme de la suivante.</span></label><input type="checkbox" class="switch" id="s-mail-dim" data-set="emailDimanche" ${st.emailDimanche !== false ? "checked" : ""}></div>
         <div class="setting"><label for="s-mail-rel"><b>Rappel après 4 jours sans séance</b><span class="tiny">Un seul e-mail, au plus une fois par semaine.</span></label><input type="checkbox" class="switch" id="s-mail-rel" data-set="emailRelance" ${st.emailRelance !== false ? "checked" : ""}></div>
+        <div class="setting"><label for="s-clt"><b>Classement de la semaine</b><span class="tiny">Ton prénom et tes points de la semaine sont visibles des autres apprenants, et tu vois les leurs.</span></label><input type="checkbox" class="switch" id="s-clt" data-set="classement" ${st.classement !== false ? "checked" : ""}></div>
         <div class="setting"><label for="s-fx"><b>Célébrations</b><span class="tiny">Animations de score et de trophées.</span></label><input type="checkbox" class="switch" id="s-fx" data-set="fx" ${st.fx ? "checked" : ""}></div>
       </section>
       <section class="sec" aria-labelledby="rep-t"><h2 class="h-sec" id="rep-t">Signaler une erreur</h2>
@@ -3048,7 +3187,7 @@ body.has-arb #app::after { content: ""; display: block; height: 64px; }
       return;
     }
     if (!S.content) { app.innerHTML = vEmpty(); renderTabs(); return; }
-    const views = { home: vHome, train: vTrain, chapter: vChapter, quiz: vQuiz, result: vResult, tour: vTour, match: vMatch, examIntro: vExamIntro, exam: vExam, examFix: vExamFix, cards: vCards, cardPlay: vCardPlay, revisions: vTrain, fiche: vFiche, ficheEdit: vFicheEdit, cours: vCours, outil: vOutil, module: vModule, progress: vProgress, me: vMe, news: vNews, veille: vVeille, lecon: vLecon, suivi: vSuivi };
+    const views = { home: vHome, train: vTrain, chapter: vChapter, quiz: vQuiz, result: vResult, tour: vTour, match: vMatch, examIntro: vExamIntro, exam: vExam, examFix: vExamFix, cards: vCards, cardPlay: vCardPlay, revisions: vTrain, fiche: vFiche, ficheEdit: vFicheEdit, cours: vCours, outil: vOutil, module: vModule, progress: vProgress, me: vMe, news: vNews, veille: vVeille, lecon: vLecon, suivi: vSuivi, classement: vClassement };
     app.innerHTML = typo((views[S.view] || vHome)()) + (S.navConfirm ? `<div class="confirm-layer"><div class="confirm" role="alertdialog" aria-modal="true" aria-labelledby="nc-t" aria-describedby="nc-d"><b id="nc-t">${esc(S.navConfirm.titre)}</b><p id="nc-d" class="small muted" style="margin:0">${esc(S.navConfirm.texte)}</p>
       <div class="confirm-actions"><button class="btn btn-primary" data-act="nav-stay">Rester</button><button class="btn btn-ghost" data-act="nav-leave">Quitter</button></div></div></div>` : "");
     renderTabs();
@@ -3090,7 +3229,7 @@ body.has-arb #app::after { content: ""; display: block; height: 64px; }
       case "read-done": {
         const first = !isRead(param);
         S.progress.read = Object.assign({}, S.progress.read, { [param]: today(), ["f:" + param]: today() });
-        if (first) { S.progress.xp += 20; save(); toast("Cours lu : +20 points"); } else save();
+        if (first) { gagner(20); save(); toast("Cours lu : +20 points"); } else save();
         go("fiche", param); break;
       }
       case "chapter": { const c = C.chapter(param); startSession("chapter", C.qOf(param).map((q) => q.id), "Chapitre : " + (c?.titre || "")); break; }
@@ -3122,6 +3261,7 @@ body.has-arb #app::after { content: ""; display: block; height: 64px; }
         break;
       }
       case "stay": if (s) { s.confirmQuit = false; render(); } break;
+      case "clt-retry": S.classement = null; loadClassement(true); render(); break;
       case "nav-stay": S.navConfirm = null; render(); break;
       case "nav-leave": S.navConfirm = null; S.navForce = true; history.back(); break;
       case "quit-yes": { const any = S.session?.results.length; S.session = null; keepSession(); toast(any ? "Match quitté. Tes réponses sont gardées." : "Match quitté."); go("home"); break; }
@@ -3168,7 +3308,7 @@ body.has-arb #app::after { content: ""; display: block; height: 64px; }
         const avant = leconEtat(param), reussie = right === total;
         /* 10 points la première fois ; 5 points de rattrapage quand une leçon « À revoir » devient « Réussie » */
         const bonus = !avant ? 10 : (avant.cle === "revoir" && reussie ? 5 : 0), rattrapage = !!avant && avant.cle === "revoir" && reussie;
-        S.progress.xp += bonus;
+        gagner(bonus);
         const meilleur = avant?.ok != null ? Math.max(avant.ok, right) : right;
         S.progress.lecons = Object.assign({}, S.progress.lecons, { [param]: { d: t, ok: meilleur, n: total } });
         const streak = bumpStreak(t).count, won = checkTrophies(t);
@@ -3249,7 +3389,9 @@ body.has-arb #app::after { content: ""; display: block; height: 64px; }
   document.addEventListener("change", (e) => {
     if (e.target.id === "s-name") { S.progress.settings.name = e.target.value.trim(); S.name = S.progress.settings.name; save(); if (S.view === "me") render(); toast("Prénom enregistré."); return; }
     const k = e.target.dataset?.set; if (!k) return;
-    S.progress.settings[k] = e.target.checked; save(); render();
+    S.progress.settings[k] = e.target.checked; save();
+    if (k === "classement") { S.classement = null; toast(e.target.checked ? "Tu participes au classement de la semaine." : "Tu es retiré du classement de la semaine."); }
+    render();
   });
   // Editor: toolbar buttons keep the text selection; what is pasted goes through the allow-list
   document.addEventListener("mousedown", (e) => { if (e.target.closest(".ed-tool")) e.preventDefault(); });
@@ -3337,7 +3479,7 @@ body.has-arb #app::after { content: ""; display: block; height: 64px; }
   /* ---------- Boot ---------- */
   const CFG = window.EA_CONFIG || {};
   /* ---------- New version notice: GitHub Pages keeps the page in cache for up to 10 minutes ---------- */
-  const BUILD = "11c8047c30ef";
+  const BUILD = "1b2e0f9248db";
   const UPD = { remote: null, last: 0 };
   function updatePaint(allowed) {
     if (allowed !== undefined) UPD.allowed = allowed;
