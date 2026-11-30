@@ -37585,7 +37585,12 @@
 "titre": "Des leçons de 5 minutes pour le module 03",
 "texte": "Le module 03, Droit des sociétés, propose 15 leçons courtes : une situation de club, la règle, le piège d'examen, puis 3 questions. Tu les trouves en haut de la page du module, ou sur l'accueil avec « Ta prochaine leçon ». Les autres modules suivront, en commençant par le module 01.",
 "erreurs": [],
-"precisions": []
+"precisions": [],
+"lien": {
+"go": "module",
+"param": "societes",
+"label": "Ouvrir le module 03"
+}
 },
 {
 "id": "n-lecons-m01-2026-11-17",
@@ -37594,7 +37599,12 @@
 "titre": "Le module 01 passe aux leçons, et chaque leçon compte",
 "texte": "Le module 01, Institutions et statut de l'agent, propose 17 leçons de 5 minutes, du CNOSF à la lutte contre le blanchiment. En fin de leçon, un bilan affiche tes points, ta série de jours et ta progression dans le module : une leçon terminée compte comme un jour de travail, et les trophées tombent tout de suite.",
 "erreurs": [],
-"precisions": []
+"precisions": [],
+"lien": {
+"go": "module",
+"param": "agents",
+"label": "Ouvrir le module 01"
+}
 },
 {
 "id": "n-lecons-m06-2026-11-19",
@@ -37603,7 +37613,12 @@
 "titre": "Le module 06, Droit du travail, passe aux leçons",
 "texte": "17 leçons de 5 minutes, du CDD spécifique du sportif à la rupture du contrat et à la protection sociale. Elles reprennent toutes les questions du module : en les terminant, tu couvres tout le droit du travail de l'examen.",
 "erreurs": [],
-"precisions": []
+"precisions": [],
+"lien": {
+"go": "module",
+"param": "travail",
+"label": "Ouvrir le module 06"
+}
 },
 {
 "id": "n-lecons-sources-2026-11-19",
@@ -37612,7 +37627,11 @@
 "titre": "9 leçons précisées avec les règlements du football",
 "texte": "Les leçons s'appuient maintenant aussi sur le règlement des agents sportifs de la FFF, le règlement de la DNCG, la Charte du football professionnel et la convention collective du sport. À retenir : le CDD spécifique du sportif ne comporte pas de période d'essai ; à la FFF, le contrat d'agent dure deux ans au plus ; en football professionnel, le contrat du joueur ne prend effet qu'une fois homologué par la LFP.",
 "erreurs": [],
-"precisions": []
+"precisions": [],
+"lien": {
+"go": "train",
+"label": "Ouvrir le Programme"
+}
 },
 {
 "id": "n-lecons-m05-2026-11-19",
@@ -37621,7 +37640,12 @@
 "titre": "Le module 05, Droit fiscal, passe aux leçons",
 "texte": "15 leçons de 5 minutes : impôt sur le revenu, impôt sur les sociétés, micro-entreprise, TVA, et la fiscalité propre au sportif et à l'agent. Les chiffres sont ceux de 2026 ; ils seront mis à jour après la loi de finances pour 2027.",
 "erreurs": [],
-"precisions": []
+"precisions": [],
+"lien": {
+"go": "module",
+"param": "fiscal",
+"label": "Ouvrir le module 05"
+}
 },
 {
 "id": "n-lecons-m08-2026-11-19",
@@ -37630,7 +37654,12 @@
 "titre": "Le module 08, Droit des assurances, passe aux leçons",
 "texte": "11 leçons de 5 minutes, avec un fil rouge : ne jamais confondre la responsabilité civile, qui paie les dommages causés aux autres, et l'individuelle accident, qui indemnise ses propres blessures. Obligation d'assurance des clubs, sportifs de haut niveau, assurance de l'agent : tout y est.",
 "erreurs": [],
-"precisions": []
+"precisions": [],
+"lien": {
+"go": "module",
+"param": "assurances",
+"label": "Ouvrir le module 08"
+}
 },
 {
 "id": "n-lecons-m02-2026-11-19",
@@ -37639,7 +37668,12 @@
 "titre": "Le module 02, Droit des contrats, passe aux leçons",
 "texte": "16 leçons de 5 minutes, du contrat en général au mandat de l'agent sportif. Chaque leçon part du Code civil, puis montre la règle spéciale de l'agent, qui l'emporte : écrit obligatoire, durée limitée, rémunération plafonnée, transmission à la fédération.",
 "erreurs": [],
-"precisions": []
+"precisions": [],
+"lien": {
+"go": "module",
+"param": "contrats",
+"label": "Ouvrir le module 02"
+}
 },
 {
 "id": "n-lecons-m04-2026-11-19",
@@ -37648,7 +37682,12 @@
 "titre": "Le module 04, Droit des associations, passe aux leçons",
 "texte": "11 leçons de 5 minutes, au plus près de la vie d'un club amateur : créer et faire vivre une association, son agrément sportif, traiter avec un agent, la fiscalité et la rémunération des dirigeants. Les questions des annales sur la loi de 1901 et les fonds de dotation y sont toutes reprises.",
 "erreurs": [],
-"precisions": []
+"precisions": [],
+"lien": {
+"go": "module",
+"param": "associations",
+"label": "Ouvrir le module 04"
+}
 },
 {
 "id": "n-lecons-m07-2026-11-20",
@@ -37657,7 +37696,12 @@
 "titre": "Le module 07, Droit de la personnalité, passe aux leçons",
 "texte": "11 leçons de 5 minutes pour ne plus confondre trois régimes : le droit à l'image de chacun, la redevance d'image versée par le club au joueur professionnel, et le sponsoring personnel avec une marque. Avec les deepfakes, le droit au nom et la marque.",
 "erreurs": [],
-"precisions": []
+"precisions": [],
+"lien": {
+"go": "module",
+"param": "personnalite",
+"label": "Ouvrir le module 07"
+}
 },
 {
 "id": "n-lecons-m09-2026-11-20",
@@ -37666,7 +37710,12 @@
 "titre": "Le module 09, La loi du 3 août 2026, passe aux leçons",
 "texte": "11 leçons de 5 minutes qui montrent ce que la loi a changé, avec un tableau « avant / après » : carte professionnelle, formation, contrat et rémunération de l'agent, mineurs, société de l'agent en 2028, sociétés sportives et contrôle de gestion. Les décrets attendus en 2027 y sont signalés.",
 "erreurs": [],
-"precisions": []
+"precisions": [],
+"lien": {
+"go": "module",
+"param": "actualite",
+"label": "Ouvrir le module 09"
+}
 },
 {
 "id": "n-lecons-m10-2026-11-20",
@@ -37675,7 +37724,12 @@
 "titre": "Le dopage devient le module 10, en leçons",
 "texte": "Le dopage est au programme officiel de l'épreuve générale et est tombé en cas pratique en 2025 : il devient un module à part entière, avec 9 leçons de 5 minutes, de la liste des interdictions aux sanctions de l'entourage du sportif. Les leçons suivent le Code du sport et signalent les points où le Code mondial antidopage 2027 diffère.",
 "erreurs": [],
-"precisions": []
+"precisions": [],
+"lien": {
+"go": "module",
+"param": "dopage",
+"label": "Ouvrir le module 10"
+}
 },
 {
 "id": "n-semaine-2026-11-21",
@@ -37684,7 +37738,11 @@
 "titre": "Ton programme de la semaine",
 "texte": "Chaque lundi, l'accueil te propose les leçons de la semaine, avec ta progression : la suite du parcours, et une leçon à revoir quand il y en a. Le rythme conseillé est calculé pour finir les leçons fin mai 2027 et garder cinq mois de matchs et d'examens blancs avant l'épreuve. Une leçon terminée avec une erreur s'affiche « À revoir » : refais-la pour la réussir, ton meilleur score est gardé.",
 "erreurs": [],
-"precisions": []
+"precisions": [],
+"lien": {
+"go": "home",
+"label": "Voir ta semaine"
+}
 },
 {
 "id": "n-retour-2026-11-21",
@@ -37702,7 +37760,11 @@
 "titre": "« Comment ça marche » remis à jour",
 "texte": "La visite guidée présente maintenant ta semaine et les leçons de 5 minutes. Pour un nouvel apprenant, elle se termine sur sa première leçon ; relue depuis Mon espace, elle se ferme simplement avec « Terminer », sans lancer de match.",
 "erreurs": [],
-"precisions": []
+"precisions": [],
+"lien": {
+"act": "tour-open",
+"label": "Revoir la visite"
+}
 },
 {
 "id": "n-arbitre-lecons-2026-11-21",
@@ -37720,7 +37782,11 @@
 "titre": "Le classement de la semaine",
 "texte": "Sur l'Accueil, un classement amical entre apprenants : points de la semaine, jours de séance, leçons faites et forme des 5 derniers jours. Tout le monde repart de 0 chaque lundi, et cette semaine ouvre la saison. Les autres ne voient que ton prénom et ces chiffres ; tu peux te retirer du classement dans Mon espace, Réglages.",
 "erreurs": [],
-"precisions": []
+"precisions": [],
+"lien": {
+"go": "classement",
+"label": "Voir le classement"
+}
 },
 {
 "id": "n-billets-2026-11-15",
@@ -37729,7 +37795,11 @@
 "titre": "Les 290 billets sont réécrits",
 "texte": "Chaque billet donne maintenant la règle avec ses conditions, un exemple de football, le piège d'examen quand il y en a un, et sa source. Ce que tu avais appris reste juste : aucun billet ne repasse en révision.",
 "erreurs": [],
-"precisions": []
+"precisions": [],
+"lien": {
+"go": "cards",
+"label": "Voir les billets"
+}
 },
 {
 "id": "n-appli-2026-11-20",

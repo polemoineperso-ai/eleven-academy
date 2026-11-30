@@ -868,6 +868,8 @@ body.has-arb #app::after { content: ""; display: block; height: 64px; }
 .hero-sub { margin: 8px 0 0; font-size: 14.5px; color: var(--fg-2); max-width: 52ch; }
 .hero-hello { margin: 8px 0 0; font-size: 13px; color: var(--fg-3); }
 .side-card { display: flex; flex-direction: column; gap: 12px; }
+.news-older > summary { min-height: 44px; display: flex; align-items: center; color: var(--green); font-weight: 600; font-size: 14px; cursor: pointer; }
+.news-older[open] > summary { margin-bottom: 8px; }
 /* Classement de la semaine : tableau de championnat, chiffres de tableau d'affichage */
 .clt-mini { list-style: none; margin: 0; padding: 0; }
 .clt-mini li { display: grid; grid-template-columns: 30px minmax(0, 1fr) auto auto; align-items: center; gap: 4px 10px; min-height: 48px; padding: 6px 10px; border-bottom: 1px solid var(--line); }
@@ -2577,10 +2579,11 @@ body.has-arb #app::after { content: ""; display: block; height: 64px; }
   const newsAll = () => S.content?.nouveautes || [];
   const newsUnseen = () => { const seen = new Set(S.progress.newsSeen || []); return newsAll().filter((n) => !seen.has(n.id)); };
   const newsCount = (n) => `${n} nouveauté${n > 1 ? "s" : ""}`;
+  const newsLien = (l) => (l ? `<div class="news-acts"><button class="link-btn" ${l.act ? `data-act="${esc(l.act)}"` : `data-go="${esc(l.go)}"${l.param ? ` data-param="${esc(l.param)}"` : ""}`}>${icon("chevron")}${esc(l.label)}</button></div>` : "");
   function newsItem(n) {
     const fresh = (S.newsFresh || []).includes(n.id);
     const meta = (extra) => `<p class="news-meta">${fresh ? `<span class="is-new">Nouveau</span>` : ""}${extra}</p>`;
-    if (n.genre === "appli" && n.texte) return `<article class="news-item">${meta(`<span>${icon("refresh")}Publié le ${esc(frDate(n.d))}</span>`)}<h3>${esc(n.titre)}</h3><p class="news-ba" style="margin:0"><span style="font-size:15px;line-height:1.55">${esc(n.texte)}</span></p><div class="news-acts"><button class="link-btn" data-go="cards">${icon("play")}Voir les billets</button></div></article>`;
+    if (n.genre === "appli" && n.texte) return `<article class="news-item">${meta(`<span>${icon("refresh")}Publié le ${esc(frDate(n.d))}</span>`)}<h3>${esc(n.titre)}</h3><p class="news-ba" style="margin:0"><span style="font-size:15px;line-height:1.55">${esc(n.texte)}</span></p>${newsLien(n.lien)}</article>`;
     if (n.genre === "appli") {
       const qs = n.erreurs.filter((e) => e.g === "q" && C.q(e.id)).map((e) => e.id), ks = n.erreurs.filter((e) => e.g === "k").map((e) => e.id);
       return `<article class="news-item">${meta(`<span>${icon("refresh")}Publié le ${esc(frDate(n.d))}</span>`)}
@@ -2609,13 +2612,16 @@ body.has-arb #app::after { content: ""; display: block; height: 64px; }
       S.newsFresh = newsUnseen().map((n) => n.id);
       if (S.newsFresh.length) { S.progress.newsSeen = newsAll().map((n) => n.id); save(); }
     }
-    const droit = newsAll().filter((n) => n.genre === "droit"), appli = newsAll().filter((n) => n.genre === "appli");
+    const droit = newsAll().filter((n) => n.genre === "droit");
+    const appli = newsAll().filter((n) => n.genre === "appli").map((n, i) => [n, i]).sort((a, b) => (b[0].d || "").localeCompare(a[0].d || "") || b[1] - a[1]).map((x) => x[0]);
+    const recentes = appli.slice(0, 5), anciennes = appli.slice(5);
     return `${header()}<main class="screen narrow">
       <div class="greet"><h1 class="h-screen">Ce qui a changé</h1>
         <p class="muted small">Les règles qui ont évolué et les corrections de l'appli. À l'examen, c'est le droit en vigueur le jour de l'épreuve qui compte.</p>
         ${veilleLine(true)}</div>
       ${droit.length ? `<section class="news-group" aria-labelledby="nd-t"><h2 class="h-sec" id="nd-t">Dans le droit</h2>${droit.map(newsItem).join("")}</section>` : ""}
-      ${appli.length ? `<section class="news-group" aria-labelledby="na-t"><h2 class="h-sec" id="na-t">Dans l'appli</h2>${appli.map(newsItem).join("")}</section>` : ""}
+      ${appli.length ? `<section class="news-group" aria-labelledby="na-t"><h2 class="h-sec" id="na-t">Dans l'appli</h2>${recentes.map(newsItem).join("")}
+        ${anciennes.length ? `<details class="news-older"><summary>Annonces plus anciennes (${anciennes.length})</summary>${anciennes.map(newsItem).join("")}</details>` : ""}</section>` : ""}
     </main>`;
   }
   /* ---------- Veille juridique (VEILLE_DEFINITION.md) ---------- */
@@ -3479,7 +3485,7 @@ body.has-arb #app::after { content: ""; display: block; height: 64px; }
   /* ---------- Boot ---------- */
   const CFG = window.EA_CONFIG || {};
   /* ---------- New version notice: GitHub Pages keeps the page in cache for up to 10 minutes ---------- */
-  const BUILD = "1b2e0f9248db";
+  const BUILD = "7b2e8b8470e6";
   const UPD = { remote: null, last: 0 };
   function updatePaint(allowed) {
     if (allowed !== undefined) UPD.allowed = allowed;
