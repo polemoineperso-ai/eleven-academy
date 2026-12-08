@@ -3048,7 +3048,7 @@ body.has-arb #app::after { content: ""; display: block; height: 64px; }
     const endsOnNote = A.msgs.at(-1)?.role === "note" && !A.busy;
     const turns = A.msgs.map((m, i) => m.role === "user" ? `<p class="arb-me">${esc(m.text)}</p>` : m.role === "note" ? (endsOnNote && i === lastAns ? "" : `<p class="arb-note">${esc(m.text)}</p>`) : arbAnswer(m, i === lastAns && !A.busy)).join("");
     const chips = `<div class="arb-sugg">${arbSuggestions().map((t) => `<button type="button" data-act="arb-ask" data-param="${esc(t)}">${esc(t)}</button>`).join("")}</div>`;
-    return `${A.msgs.length ? "" : `<p class="arb-intro">Pose ta question : je réponds à partir de tes cours, de tes fiches et des articles de l'appli.</p>${chips}`}
+    return `${A.msgs.length ? "" : `<p class="arb-intro">Pose ta question : je réponds à partir de tes leçons, de tes cours et des articles de loi de l'appli.</p>${chips}`}
       ${turns}
       ${endsOnNote ? `<div class="arb-ctx"><p class="arb-note is-now">${esc(A.msgs.at(-1).text)}</p>${chips}</div>` : ""}
       ${A.busy ? `<p class="arb-wait">L'arbitre consulte tes cours…</p>` : ""}
@@ -3485,7 +3485,7 @@ body.has-arb #app::after { content: ""; display: block; height: 64px; }
   /* ---------- Boot ---------- */
   const CFG = window.EA_CONFIG || {};
   /* ---------- New version notice: GitHub Pages keeps the page in cache for up to 10 minutes ---------- */
-  const BUILD = "7b2e8b8470e6";
+  const BUILD = "0abcaef6c3a9";
   const UPD = { remote: null, last: 0 };
   function updatePaint(allowed) {
     if (allowed !== undefined) UPD.allowed = allowed;
