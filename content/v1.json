@@ -26780,13 +26780,14 @@
 "ordre": 1,
 "titre": "Durée des suspensions",
 "fiche": [
-"Substance ou méthode non spécifiée : quatre ans, ramenés à deux ans si le sportif démontre l'absence d'intention (L. 232-23-3-3, I, 1°).",
-"Substance ou méthode spécifiée : deux ans, portés à quatre ans si l'AFLD démontre l'intention (L. 232-23-3-3, I, 2°).",
-"Substance d'abus hors compétition et sans rapport avec la performance : trois mois, ramenés à un mois avec un traitement approuvé par l'AFLD (L. 232-23-3-3, II).",
+"Présence ou usage d'une substance non spécifiée : quatre ans. Deux ans si le sportif établit l'absence d'intention et l'origine de la substance ; trois ans s'il établit l'origine et un contexte sans rapport avec la performance (L. 232-23-3, I).",
+"Présence ou usage d'une substance spécifiée : deux ans, portés à quatre ans si l'AFLD démontre l'intention, ou à trois ans si le sportif établit alors un contexte sans rapport avec la performance (L. 232-23-3, II).",
+"Substance d'abus hors compétition et sans rapport avec la performance : deux mois ; nouveau manquement : quatre mois, qui peuvent être ramenés à deux avec un traitement approuvé par l'AFLD (L. 232-23-3, III).",
+"Substance d'abus en compétition, sans rapport avec la performance : de six mois à deux ans, selon les circonstances (L. 232-23-3, III).",
 "Ne pas se soumettre au prélèvement : quatre ans, ramenés à deux ans si le sportif établit que ce n'était pas intentionnel (L. 232-23-3-4).",
-"Personne protégée ou sportif de niveau récréatif : de l'avertissement à deux ans de suspension selon le degré de la faute (L. 232-23-3-4)."
+"Personne protégée ou sportif de niveau récréatif qui ne se soumet pas au prélèvement : de l'avertissement à deux ans de suspension selon le degré de la faute (L. 232-23-3-4)."
 ],
-"source": "Code du sport, L. 232-23-3-3 et L. 232-23-3-4"
+"source": "Code du sport, L. 232-23-3 et L. 232-23-3-4 (en vigueur le 1er janvier 2027)"
 },
 {
 "id": "dopage-aide",
@@ -26794,14 +26795,14 @@
 "ordre": 2,
 "titre": "Aide substantielle et sursis",
 "fiche": [
-"Aide substantielle : deux conditions cumulatives, divulguer entièrement les informations et collaborer pleinement à l'enquête (L. 230-4).",
-"Elle permet un sursis jusqu'aux trois quarts de la suspension, selon la gravité de la violation et l'importance de l'aide (L. 232-23-3-2, I).",
-"Si la sanction encourue est une suspension définitive, la part ferme ne peut pas être inférieure à huit ans (L. 232-23-3-2, I).",
-"Le sursis est accordé par la commission des sanctions de l'AFLD, ou par le collège dans le cadre d'un accord de composition administrative (L. 232-23-3-2, I).",
-"Circonstances exceptionnelles tenant à la qualité de l'aide : le sursis peut aller jusqu'à la totalité de la suspension, après avis de l'Agence mondiale antidopage (L. 232-23-3-2, I).",
-"Révocation, à la demande du collège : nouvelle violation dans les dix ans à compter du prononcé de la sanction, ou arrêt de la coopération (L. 232-23-3-2, II)."
+"Aide substantielle : deux conditions cumulatives, divulguer entièrement les informations et collaborer pleinement à l'enquête (Code mondial antidopage, auquel renvoie L. 230-7).",
+"Elle permet un sursis jusqu'aux trois quarts de la suspension, selon la valeur de l'aide (L. 232-23-2-1, I).",
+"Des informations utiles, sans aller jusqu'à l'aide substantielle, permettent un sursis de 15 % au plus (L. 232-23-2-1, I).",
+"Si la sanction encourue est une suspension définitive, la part ferme ne peut pas être inférieure à huit ans en cas d'aide substantielle, à seize ans dans les autres cas (L. 232-23-2-1, I).",
+"Circonstances exceptionnelles tenant à la qualité de l'aide : le sursis peut aller jusqu'à la totalité de la suspension, après avis de l'Agence mondiale antidopage (L. 232-23-2-1, III).",
+"Révocation, à la demande du collège : arrêt de la coopération ou de la transmission des informations promises (L. 232-23-2-1, IV)."
 ],
-"source": "Code du sport, L. 230-4 et L. 232-23-3-2"
+"source": "Code du sport, L. 230-7, L. 232-23-2 et L. 232-23-2-1 (en vigueur le 1er janvier 2027)"
 },
 {
 "id": "dopage-principes",
@@ -26811,10 +26812,10 @@
 "fiche": [
 "Chaque sportif doit s'assurer qu'aucune substance interdite ne pénètre dans son organisme ; la présence suffit, sans preuve d'intention ni de faute (L. 232-9, I).",
 "Sont aussi interdits la possession sans justification et l'usage ou la tentative d'usage (L. 232-9, II).",
-"Le sportif fait état de sa qualité lors de toute consultation médicale donnant lieu à prescription (L. 232-2).",
-"Pour un traitement nécessitant une substance interdite, il demande une autorisation d'usage à des fins thérapeutiques à l'AFLD (L. 232-2)."
+"Le sportif fait état de sa qualité lors de toute consultation médicale donnant lieu à prescription (L. 232-10-4).",
+"Pour un traitement nécessitant une substance interdite, il demande une autorisation d'usage à des fins thérapeutiques à l'AFLD (L. 232-10-4 et L. 232-10-5)."
 ],
-"source": "Code du sport, L. 232-2 et L. 232-9"
+"source": "Code du sport, L. 232-9, L. 232-10-4 et L. 232-10-5"
 }
 ],
 "questions": [
@@ -27523,15 +27524,24 @@
 "Aucune réponse ci-dessus n'est correcte"
 ],
 "bonne": 2,
-"explication": "Quatre ans, ramenés à deux si le sportif prouve qu'il n'avait pas l'intention. C'est la question la plus répétée des annales.",
+"explication": "Quatre ans, ramenés à deux si le sportif prouve qu'il n'avait pas l'intention et explique comment la substance est entrée dans son organisme. Depuis le 1er janvier 2027, une durée de trois ans existe aussi quand, sans démontrer l'absence d'intention, il établit à la fois l'origine de la substance et un usage sans rapport avec la performance sportive (L. 232-23-3, I). C'est la question la plus répétée des annales.",
 "article": {
 "texte": "Code du sport",
-"ref": "L. 232-23-3-3, I, 1°",
-"extrait": "Est de quatre ans lorsque ce manquement implique une substance ou méthode non spécifiée. Cette durée est ramenée à deux ans lorsque le sportif démontre qu'il n'a pas eu l'intention de commettre ce manquement",
-"version_du": "2021-04-21"
+"ref": "L. 232-23-3, I",
+"extrait": "La durée des mesures de suspension […] est de quatre ans lorsque ce manquement implique une substance ou méthode non spécifiée. […] 1° Lorsque le sportif peut établir la manière dont la substance a pénétré dans son organisme […] et qu'il n'a pas eu un comportement intentionnel, la durée est deux ans",
+"version_du": "2027-01-01",
+"modifie_par": "ordonnance n° 2026-1206 du 17 décembre 2026"
 },
 "origine": "Annale CNOSF 2024, QCM 4",
-"verifiee_le": "2026-11-03"
+"verifiee_le": "2026-11-03",
+"maj": [
+{
+"d": "2026-12-28",
+"t": "precision",
+"x": "La durée intermédiaire de 3 ans est ajoutée ; 4 ans et 2 ans restent la base."
+}
+],
+"v": 2
 },
 {
 "id": "dop-02",
@@ -27546,38 +27556,60 @@
 "Aucune réponse ci-dessus n'est correcte"
 ],
 "bonne": 0,
-"explication": "Pour une substance spécifiée, la charge de la preuve s'inverse : deux ans de base, quatre ans si c'est l'AFLD qui prouve l'intention.",
+"explication": "Pour une substance spécifiée, la charge de la preuve s'inverse : deux ans de base, quatre ans si c'est l'AFLD qui prouve l'intention. Depuis le 1er janvier 2027, ces quatre ans deviennent trois ans si le sportif établit que l'usage était sans rapport avec la performance sportive (L. 232-23-3, II).",
 "article": {
 "texte": "Code du sport",
-"ref": "L. 232-23-3-3, I, 2°",
-"extrait": "Est de deux ans lorsque ce manquement implique une substance ou méthode spécifiée. Cette durée est portée à quatre ans lorsqu'il est démontré par l'Agence française de lutte contre le dopage que le sportif a eu l'intention de commettre ce manquement.",
-"version_du": "2021-04-21"
+"ref": "L. 232-23-3, II",
+"extrait": "La durée des mesures de suspension […] est de deux ans lorsque ce manquement implique une substance ou méthode spécifiée. Cette durée est portée à quatre ans lorsqu'il est démontré par l'Agence française de lutte contre le dopage que le sportif a eu un comportement intentionnel.",
+"version_du": "2027-01-01",
+"modifie_par": "ordonnance n° 2026-1206 du 17 décembre 2026"
 },
 "origine": "Annale CNOSF 2025, cas pratique",
-"verifiee_le": "2026-11-03"
+"verifiee_le": "2026-11-03",
+"maj": [
+{
+"d": "2026-12-28",
+"t": "precision",
+"x": "La durée intermédiaire de 3 ans est ajoutée ; 2 ans et 4 ans restent la base."
+}
+],
+"v": 2
 },
 {
 "id": "dop-03",
 "chapitre": "dopage-sanctions",
 "niveau": 2,
-"enonce": "Un sportif établit avoir consommé une substance d'abus hors compétition, sans rapport avec la performance, et suit un traitement approuvé par l'AFLD. Sa suspension peut être ramenée à :",
+"enonce": "Un sportif établit avoir consommé une substance d'abus hors compétition, dans un contexte sans rapport avec la performance sportive. C'est son premier manquement de ce type. La durée de sa suspension est de :",
 "options": [
-"1 mois",
+"2 mois",
 "3 mois",
 "6 mois",
 "1 an",
 "Aucune réponse ci-dessus n'est correcte"
 ],
 "bonne": 0,
-"explication": "Trois mois de base, ramenés à un mois avec un traitement approuvé par l'AFLD.",
+"explication": "Deux mois depuis le 1er janvier 2027. Pour un nouveau manquement avec une substance d'abus, la durée passe à quatre mois, qui peuvent être ramenés à deux si le sportif s'engage dans un traitement approuvé par l'AFLD (L. 232-23-3, III).",
 "article": {
 "texte": "Code du sport",
-"ref": "L. 232-23-3-3, II, 1°",
-"extrait": "[…] la durée des mesures de suspension […] est de trois mois. Cette durée peut être ramenée à un mois si le sportif suit un traitement contre l'usage de substances d'abus approuvé par l'Agence française de lutte contre le dopage",
-"version_du": "2021-04-21"
+"ref": "L. 232-23-3, III, 1°",
+"extrait": "Si le sportif peut établir que l'ingestion ou l'usage de la substance s'est produit hors compétition et dans un contexte sans rapport avec la performance sportive, la durée des mesures de suspension […] est de deux mois.",
+"version_du": "2027-01-01",
+"modifie_par": "ordonnance n° 2026-1206 du 17 décembre 2026"
 },
 "origine": "Rédigée d'après le texte",
-"verifiee_le": "2026-11-03"
+"verifiee_le": "2026-11-03",
+"avant": {
+"jusqu_au": "2026-12-31",
+"regle": "Trois mois, ramenés à un mois avec un traitement approuvé par l'AFLD."
+},
+"maj": [
+{
+"d": "2026-12-28",
+"t": "regle",
+"x": "Substance d'abus : la suspension est de 2 mois, et non plus de 3 mois ramenés à 1."
+}
+],
+"v": 2
 },
 {
 "id": "dop-04",
@@ -27597,7 +27629,8 @@
 "texte": "Code du sport",
 "ref": "L. 232-23-3-4",
 "extrait": "La durée des mesures de suspension […] à raison d'un manquement au 4° de l'article L. 232-10 et à l'article L. 232-9-2 est de quatre ans. Elle peut être réduite dans les conditions suivantes […]",
-"version_du": "2021-04-21"
+"version_du": "2027-01-01",
+"modifie_par": "ordonnance n° 2026-1206 du 17 décembre 2026"
 },
 "origine": "Rédigée d'après le texte",
 "verifiee_le": "2026-11-03"
@@ -27606,7 +27639,7 @@
 "id": "dop-05",
 "chapitre": "dopage-aide",
 "niveau": 2,
-"enonce": "Selon le code du sport, l'aide substantielle en matière de lutte contre le dopage suppose :",
+"enonce": "En matière de lutte contre le dopage, l'aide substantielle suppose :",
 "options": [
 "De reconnaître les faits devant la commission des sanctions",
 "De divulguer entièrement les informations en sa possession et de collaborer pleinement à l'enquête",
@@ -27615,15 +27648,23 @@
 "Aucune réponse ci-dessus n'est correcte"
 ],
 "bonne": 1,
-"explication": "Les deux conditions sont cumulatives : la divulgation complète des informations et la pleine collaboration à l'enquête.",
+"explication": "Les deux conditions sont cumulatives : la divulgation complète des informations et la pleine collaboration à l'enquête. Depuis le 1er janvier 2027, le Code du sport renvoie à la définition du Code mondial antidopage (L. 230-7).",
 "article": {
-"texte": "Code du sport",
-"ref": "L. 230-4",
-"extrait": "Constitue une aide substantielle […] le fait pour une personne de : 1° Divulguer entièrement […] toutes les informations en sa possession […] 2° Et de collaborer pleinement à l'enquête et à l'examen de toute affaire liée à ces informations […]",
-"version_du": "2021-04-21"
+"texte": "Code mondial antidopage 2027",
+"ref": "Appendice 1, auquel renvoie L. 230-7 du Code du sport",
+"extrait": "[…] une personne qui fournit une aide substantielle devra : (1) divulguer entièrement […] toutes les informations en sa possession […] et (2) collaborer pleinement à l'enquête […]",
+"version_du": "2027-01-01"
 },
 "origine": "Annale CNOSF 2025, cas pratique",
-"verifiee_le": "2026-11-03"
+"verifiee_le": "2026-11-03",
+"maj": [
+{
+"d": "2026-12-28",
+"t": "precision",
+"x": "La définition vient désormais du Code mondial antidopage, sans changer."
+}
+],
+"v": 2
 },
 {
 "id": "dop-06",
@@ -27638,15 +27679,24 @@
 "Aucune réponse ci-dessus n'est correcte"
 ],
 "bonne": 2,
-"explication": "Jusqu'aux trois quarts, en fonction de la gravité de la violation et de l'importance de l'aide. Le sursis total n'est possible qu'à titre exceptionnel, après avis de l'Agence mondiale antidopage.",
+"explication": "Jusqu'aux trois quarts, en fonction de la valeur de l'aide substantielle. Le sursis total n'est possible qu'à titre exceptionnel, après avis de l'Agence mondiale antidopage. Des informations utiles qui ne sont pas une aide substantielle permettent un sursis de 15 % au plus (L. 232-23-2-1).",
 "article": {
 "texte": "Code du sport",
-"ref": "L. 232-23-3-2, I",
-"extrait": "Les sanctions mentionnées au 2° du I de l'article L. 232-23 peuvent être assorties du sursis à concurrence des trois quarts de leur durée […] en fonction de la gravité de la violation commise par l'intéressé et de l'importance de l'aide substantielle fournie par lui.",
-"version_du": "2021-04-21"
+"ref": "L. 232-23-2-1, I",
+"extrait": "Les sanctions mentionnées au 2° du I de l'article L. 232-23 peuvent être assorties du sursis à concurrence des trois quarts de leur durée […] en fonction de la valeur de l'aide substantielle fournie.",
+"version_du": "2027-01-01",
+"modifie_par": "ordonnance n° 2026-1206 du 17 décembre 2026"
 },
 "origine": "Annale CNOSF 2025, cas pratique",
-"verifiee_le": "2026-11-03"
+"verifiee_le": "2026-11-03",
+"maj": [
+{
+"d": "2026-12-28",
+"t": "precision",
+"x": "Le sursis de 15 % pour des informations utiles est ajouté."
+}
+],
+"v": 2
 },
 {
 "id": "dop-07",
@@ -27661,21 +27711,30 @@
 "Aucune réponse ci-dessus n'est correcte"
 ],
 "bonne": 2,
-"explication": "Huit ans de suspension ferme au minimum.",
+"explication": "Huit ans de suspension ferme au minimum en cas d'aide substantielle. Si la personne n'a fourni que des informations utiles, sans aide substantielle, ce minimum est de seize ans (L. 232-23-2-1, I).",
 "article": {
 "texte": "Code du sport",
-"ref": "L. 232-23-3-2, I",
-"extrait": "Lorsque la sanction encourue est une suspension définitive, la période non assortie du sursis en application du présent article ne peut être inférieure à huit ans.",
-"version_du": "2021-04-21"
+"ref": "L. 232-23-2-1, I",
+"extrait": "Lorsque la sanction encourue est une suspension définitive, la période non assortie du sursis en application du présent article ne peut être inférieure à huit ans en cas d'aide substantielle et seize ans dans les autres cas.",
+"version_du": "2027-01-01",
+"modifie_par": "ordonnance n° 2026-1206 du 17 décembre 2026"
 },
 "origine": "Rédigée d'après le texte",
-"verifiee_le": "2026-11-03"
+"verifiee_le": "2026-11-03",
+"maj": [
+{
+"d": "2026-12-28",
+"t": "precision",
+"x": "Le minimum de 16 ans, sans aide substantielle, est ajouté."
+}
+],
+"v": 2
 },
 {
 "id": "dop-08",
 "chapitre": "dopage-aide",
 "niveau": 2,
-"enonce": "À la demande du collège de l'AFLD, la commission des sanctions peut révoquer le sursis accordé pour aide substantielle si le sportif :",
+"enonce": "Selon l'article L. 232-23-2-1 du Code du sport, la commission des sanctions de l'AFLD, saisie par le collège, peut révoquer le sursis accordé pour aide substantielle si le sportif :",
 "options": [
 "Commet une nouvelle violation dans les dix ans suivant la sanction",
 "Cesse de coopérer ou de transmettre les informations promises",
@@ -27683,16 +27742,29 @@
 "Les réponses A et B sont correctes",
 "Aucune réponse ci-dessus n'est correcte"
 ],
-"bonne": 3,
-"explication": "Deux causes de révocation : une nouvelle violation dans les dix ans à compter du prononcé de la sanction, ou l'arrêt de la coopération.",
+"bonne": 1,
+"explication": "Depuis le 1er janvier 2027, l'article ne cite plus qu'une cause : la personne cesse de coopérer ou de transmettre les informations promises. La nouvelle violation dans les dix ans, citée par l'ancien texte, a disparu de la liste ; elle est sanctionnée par les règles de la récidive (L. 232-23-3-8).",
 "article": {
 "texte": "Code du sport",
-"ref": "L. 232-23-3-2, II",
-"extrait": "A la demande du collège, la commission des sanctions […] peut révoquer le sursis lorsque la personne qui en bénéficie : 1° A commis, dans le délai de dix ans à compter de la date du prononcé de la sanction faisant l'objet du sursis, une violation […] 2° Ou cesse de coopérer ou de transmettre les informations qu'elle s'était engagée à fournir […]",
-"version_du": "2021-04-21"
+"ref": "L. 232-23-2-1, IV",
+"extrait": "Le collège demande à la commission des sanctions […] de révoquer le sursis lorsque la personne qui en bénéficie cesse de coopérer ou de transmettre les informations qu'elle s'était engagée à fournir et qui lui ont permis de bénéficier de ce sursis.",
+"version_du": "2027-01-01",
+"modifie_par": "ordonnance n° 2026-1206 du 17 décembre 2026"
 },
 "origine": "Annale CNOSF 2025, cas pratique",
-"verifiee_le": "2026-11-03"
+"verifiee_le": "2026-11-03",
+"avant": {
+"jusqu_au": "2026-12-31",
+"regle": "Deux causes, l'arrêt de la coopération et une nouvelle violation dans les dix ans suivant la sanction. C'est la réponse attendue à l'annale 2025."
+},
+"maj": [
+{
+"d": "2026-12-28",
+"t": "regle",
+"x": "Le sursis n'est plus révoqué que si la personne cesse de coopérer."
+}
+],
+"v": 2
 },
 {
 "id": "dop-09",
@@ -27712,8 +27784,8 @@
 "texte": "Code du sport",
 "ref": "L. 232-9, I",
 "extrait": "La violation de l'interdiction […] est établie par la présence, dans un échantillon fourni par le sportif, d'une substance interdite, de ses métabolites ou de ses marqueurs, sans qu'il y ait lieu de faire la preuve que l'usage de cette substance a revêtu un caractère intentionnel ou a résulté d'une faute ou d'une négligence du sportif.",
-"version_du": "2026-03-20",
-"modifie_par": "loi n° 2026-201 du 20 mars 2026"
+"version_du": "2027-01-01",
+"modifie_par": "ordonnance n° 2026-1206 du 17 décembre 2026"
 },
 "origine": "Rédigée d'après le texte",
 "verifiee_le": "2026-11-03"
@@ -27731,13 +27803,13 @@
 "Le CNOSF"
 ],
 "bonne": 2,
-"explication": "À l'AFLD (C. sport, L. 232-2 et R. 232-74 ; un sportif de niveau international s'adresse à sa fédération internationale). Un traitement conforme à une autorisation n'entraîne ni sanction disciplinaire ni sanction pénale.",
+"explication": "À l'AFLD (C. sport, L. 232-10-4). Il n'y a pas de violation quand les faits sont compatibles avec une autorisation d'usage à des fins thérapeutiques (L. 232-9).",
 "article": {
 "texte": "Code du sport",
-"ref": "L. 232-2",
+"ref": "L. 232-10-4",
 "extrait": "Le sportif […] dont l'état de santé requiert l'utilisation d'une substance ou méthode figurant sur la liste des interdictions […] peut adresser à l'Agence française de lutte contre le dopage des demandes d'autorisation d'usage à des fins thérapeutiques.",
-"version_du": "2026-03-20",
-"modifie_par": "loi n° 2026-201 du 20 mars 2026"
+"version_du": "2027-01-01",
+"modifie_par": "ordonnance n° 2026-1206 du 17 décembre 2026"
 },
 "origine": "Rédigée d'après le texte",
 "verifiee_le": "2026-11-03",
@@ -27746,9 +27818,14 @@
 "d": "2026-11-20",
 "t": "precision",
 "x": "L'énoncé vise le sportif de niveau national ; le sportif international s'adresse à sa fédération internationale."
+},
+{
+"d": "2026-12-28",
+"t": "precision",
+"x": "Les numéros d'articles sont mis à jour."
 }
 ],
-"v": 2
+"v": 3
 },
 {
 "id": "dop-11",
@@ -27766,10 +27843,10 @@
 "explication": "Il fait état de sa qualité de sportif, pour que le praticien tienne compte de la liste des interdictions.",
 "article": {
 "texte": "Code du sport",
-"ref": "L. 232-2",
+"ref": "L. 232-10-4",
 "extrait": "Le sportif fait état de sa qualité lors de toute consultation médicale qui donne lieu à prescription.",
-"version_du": "2026-03-20",
-"modifie_par": "loi n° 2026-201 du 20 mars 2026"
+"version_du": "2027-01-01",
+"modifie_par": "ordonnance n° 2026-1206 du 17 décembre 2026"
 },
 "origine": "Rédigée d'après le texte",
 "verifiee_le": "2026-11-03"
@@ -29256,15 +29333,24 @@
 "Aucune réponse ci-dessus n'est correcte"
 ],
 "bonne": 2,
-"explication": "Dix années révolues à compter de la violation, délai interrompu par tout acte d'instruction ou de poursuite (L. 232-24-1).",
+"explication": "Dix années révolues à compter de la violation alléguée, délai interrompu par tout acte d'instruction ou de poursuite prévu par le Code du sport (L. 232-24-1).",
 "article": {
 "texte": "Code du sport",
 "ref": "L. 232-24-1",
-"extrait": "L'action disciplinaire se prescrit par dix années révolues à compter de la date de la violation des dispositions du présent chapitre. Ce délai est interrompu par tout acte d'instruction ou de poursuite.",
-"version_du": "2021-04-21"
+"extrait": "L'action disciplinaire se prescrit par dix années révolues à compter de la date de la violation alléguée […]",
+"version_du": "2027-01-01",
+"modifie_par": "ordonnance n° 2026-1206 du 17 décembre 2026"
 },
 "origine": "Annale CNOSF 2024, QCM 15",
-"verifiee_le": "2026-11-03"
+"verifiee_le": "2026-11-03",
+"maj": [
+{
+"d": "2026-12-28",
+"t": "precision",
+"x": "Le délai court à compter de la violation alléguée."
+}
+],
+"v": 2
 },
 {
 "id": "dop-14",
@@ -29297,21 +29383,34 @@
 "enonce": "Le sursis accordé pour aide substantielle est fixé en fonction :",
 "options": [
 "De l'âge du sportif et de son palmarès",
-"De la gravité de la violation commise et de l'importance de l'aide fournie",
-"Du niveau de la compétition et du nombre de contrôles",
+"De la valeur de l'aide substantielle fournie",
+"De la seule gravité de la violation commise",
 "De l'avis de la fédération et du club",
 "Aucune réponse ci-dessus n'est correcte"
 ],
 "bonne": 1,
-"explication": "Ce sont les deux critères de l'article L. 232-23-3-2 : la gravité de la violation et l'importance de l'aide substantielle.",
+"explication": "Depuis le 1er janvier 2027, un seul critère : la valeur de l'aide substantielle (L. 232-23-2-1, I). La gravité de la violation n'est plus citée.",
 "article": {
 "texte": "Code du sport",
-"ref": "L. 232-23-3-2, I",
-"extrait": "Les sanctions mentionnées au 2° du I de l'article L. 232-23 peuvent être assorties du sursis à concurrence des trois quarts de leur durée […] en fonction de la gravité de la violation commise par l'intéressé et de l'importance de l'aide substantielle fournie par lui.",
-"version_du": "2021-04-21"
+"ref": "L. 232-23-2-1, I",
+"extrait": "Les sanctions […] peuvent être assorties du sursis à concurrence des trois quarts de leur durée […] en fonction de la valeur de l'aide substantielle fournie.",
+"version_du": "2027-01-01",
+"modifie_par": "ordonnance n° 2026-1206 du 17 décembre 2026"
 },
 "origine": "Annale CNOSF 2025, cas pratique",
-"verifiee_le": "2026-11-03"
+"verifiee_le": "2026-11-03",
+"avant": {
+"jusqu_au": "2026-12-31",
+"regle": "Deux critères, la gravité de la violation et l'importance de l'aide. C'est la réponse attendue à l'annale 2025."
+},
+"maj": [
+{
+"d": "2026-12-28",
+"t": "regle",
+"x": "Le sursis dépend de la seule valeur de l'aide substantielle."
+}
+],
+"v": 2
 },
 {
 "id": "ctr-46",
@@ -31597,7 +31696,7 @@
 "Aucune réponse ci-dessus n'est correcte"
 ],
 "bonne": 2,
-"explication": "Montant fixé par la CCNS à compter du 1er juillet 2023. Il a changé depuis : l'avenant n° 210 du 3 avril 2025 le porte à 42 879,55 € au 1er juillet 2025, puis à 43 308,35 € au 1er janvier 2026.",
+"explication": "Montant fixé par la CCNS à compter du 1er juillet 2023. Il a changé depuis : l'avenant n° 210 du 3 avril 2025 l'a porté à 42 879,55 € au 1er juillet 2025, puis à 43 308,35 € au 1er janvier 2026. L'avenant n° 224 du 30 septembre 2026 le porte à 43 957,98 € au 1er janvier 2027.",
 "origine": "Annale CNOSF 2023, QCM 6",
 "chapitre": "examen",
 "maj": [
@@ -31605,9 +31704,14 @@
 "d": "2026-11-11",
 "t": "precision",
 "x": "Les montants actuels de l'avenant n° 210 (2025 et 2026) sont ajoutés à l'explication."
+},
+{
+"d": "2026-12-28",
+"t": "precision",
+"x": "Le montant au 1er janvier 2027 (43 957,98 €) est ajouté."
 }
 ],
-"v": 2
+"v": 3
 },
 {
 "id": "agt-l05-q1",
@@ -34023,7 +34127,7 @@
 "Une fédération sportive délégataire"
 ],
 "bonne": 1,
-"explication": "L'AFLD est une autorité publique indépendante qui définit et met en oeuvre les actions de lutte contre le dopage (C. sport, L. 232-5, I).",
+"explication": "L'AFLD est une autorité publique indépendante qui définit et met en œuvre les actions de lutte contre le dopage (C. sport, L. 232-5).",
 "origine": "Leçon dop-l01"
 },
 {
@@ -34087,7 +34191,7 @@
 "Le fait que le sportif ne participe à aucune compétition"
 ],
 "bonne": 3,
-"explication": "La substance doit être un traitement indiqué sans qu'il existe d'alternative thérapeutique autorisée et raisonnable. Le besoin ne doit pas résulter d'un usage antérieur sans AUT (C. sport, D. 232-72).",
+"explication": "La substance doit être un traitement indiqué sans qu'il existe d'alternative thérapeutique autorisée et raisonnable. Le besoin ne doit pas résulter d'un usage antérieur sans AUT (C. sport, L. 232-10-5).",
 "origine": "Leçon dop-l03"
 },
 {
@@ -34135,7 +34239,7 @@
 "Il y a violation seulement si le sportif est professionnel"
 ],
 "bonne": 1,
-"explication": "Il est interdit à tout sportif de faire usage ou de tenter de faire usage d'une substance ou méthode interdite (C. sport, L. 232-9, II, 3° ; la tentative est définie à L. 230-5).",
+"explication": "Il est interdit à tout sportif de faire usage ou de tenter de faire usage d'une substance ou méthode interdite (C. sport, L. 232-9, II, 3° ; la tentative est définie par le Code mondial antidopage, auquel renvoie L. 230-7).",
 "origine": "Leçon dop-l05"
 },
 {
@@ -34758,20 +34862,36 @@
 "domaine": "dopage",
 "genre": "terme",
 "recto": "Substance spécifiée : quelle suspension ?",
-"verso": "Quand la violation implique une substance ou méthode spécifiée, la suspension est de deux ans. Elle est portée à quatre ans si l'Agence française de lutte contre le dopage (AFLD) démontre que le sportif a eu l'intention de commettre le manquement.",
+"verso": "Quand la violation implique une substance ou méthode spécifiée, la suspension est de deux ans. Elle est portée à quatre ans si l'Agence française de lutte contre le dopage (AFLD) démontre l'intention, ou à trois ans si le sportif établit alors que les faits étaient sans rapport avec la performance.",
 "exemple": "Un joueur est contrôlé positif à une substance spécifiée contenue dans un médicament : il encourt deux ans de suspension.",
 "piege": "Pour une substance spécifiée, c'est à l'AFLD de prouver l'intention, pas au sportif de prouver son absence.",
-"source": "C. sport, L. 232-23-3-3"
+"source": "C. sport, L. 232-23-3, II",
+"maj": [
+{
+"d": "2026-12-28",
+"t": "precision",
+"x": "La durée intermédiaire de 3 ans est ajoutée."
+}
+],
+"v": 2
 },
 {
 "id": "k-dopage-2",
 "domaine": "dopage",
 "genre": "terme",
 "recto": "Substance non spécifiée : quelle suspension ?",
-"verso": "Quand la violation implique une substance ou méthode non spécifiée, la suspension est de quatre ans. Elle est ramenée à deux ans si le sportif démontre qu'il n'a pas eu l'intention de commettre le manquement.",
-"exemple": "Un joueur contrôlé positif à un stéroïde anabolisant encourt quatre ans, sauf s'il prouve qu'il n'a pas agi intentionnellement.",
+"verso": "Quand la violation implique une substance ou méthode non spécifiée, la suspension est de quatre ans. Elle est de deux ans si le sportif établit qu'il n'avait pas l'intention et comment la substance est entrée dans son organisme, de trois ans s'il établit seulement cette origine et un contexte sans rapport avec la performance.",
+"exemple": "Un joueur contrôlé positif à un stéroïde anabolisant encourt quatre ans ; deux ans s'il prouve comment la substance est entrée dans son organisme et qu'il n'a pas agi intentionnellement.",
 "piege": "La charge de la preuve est inversée par rapport à la substance spécifiée : ici, c'est le sportif qui doit prouver.",
-"source": "C. sport, L. 232-23-3-3"
+"source": "C. sport, L. 232-23-3, I",
+"maj": [
+{
+"d": "2026-12-28",
+"t": "precision",
+"x": "La durée intermédiaire de 3 ans est ajoutée."
+}
+],
+"v": 2
 },
 {
 "id": "k-dopage-3",
@@ -34781,27 +34901,43 @@
 "verso": "Fait de divulguer entièrement, par déclaration écrite signée ou entretien enregistré, toutes les informations que l'on détient sur des violations des règles antidopage, et de collaborer pleinement à l'enquête, au besoin en témoignant.",
 "exemple": "Un joueur sanctionné révèle à l'AFLD le nom de son fournisseur et accepte de témoigner contre lui.",
 "piege": "L'aide doit permettre de découvrir ou de poursuivre une violation commise par une autre personne.",
-"source": "C. sport, L. 230-4"
+"source": "Code mondial antidopage 2027, appendice 1 ; C. sport, L. 230-7"
 },
 {
 "id": "k-dopage-4",
 "domaine": "dopage",
 "genre": "terme",
 "recto": "Sursis pour aide substantielle",
-"verso": "La suspension peut être assortie d'un sursis à concurrence des trois quarts de sa durée, selon la gravité de la violation et l'importance de l'aide substantielle fournie.",
+"verso": "La suspension peut être assortie d'un sursis à concurrence des trois quarts de sa durée, selon la valeur de l'aide substantielle fournie.",
 "exemple": "Un joueur suspendu quatre ans qui apporte une aide substantielle peut voir trois ans assortis du sursis.",
 "piege": "En cas de suspension définitive, la partie sans sursis ne peut pas être inférieure à huit ans.",
-"source": "C. sport, L. 232-23-3-2"
+"source": "C. sport, L. 232-23-2-1",
+"maj": [
+{
+"d": "2026-12-28",
+"t": "regle",
+"x": "Le sursis dépend de la seule valeur de l'aide substantielle."
+}
+],
+"v": 2
 },
 {
 "id": "k-dopage-5",
 "domaine": "dopage",
 "genre": "terme",
 "recto": "Révocation du sursis pour aide substantielle",
-"verso": "À la demande du collège de l'AFLD, la commission des sanctions peut révoquer le sursis si son bénéficiaire commet une nouvelle violation dans les dix ans du prononcé de la sanction, ou s'il cesse la coopération promise.",
+"verso": "À la demande du collège de l'AFLD, la commission des sanctions peut révoquer le sursis si son bénéficiaire cesse de coopérer ou de transmettre les informations promises.",
 "exemple": "Un joueur bénéficiaire d'un sursis refuse finalement de témoigner : le sursis peut être révoqué et la suspension reprend.",
-"piege": "Le délai de dix ans court du prononcé de la sanction, pas de la date de la violation.",
-"source": "C. sport, L. 232-23-3-2"
+"piege": "Avant le 1er janvier 2027, une nouvelle violation dans les dix ans était une seconde cause de révocation : c'est la réponse des anciennes annales.",
+"source": "C. sport, L. 232-23-2-1, IV",
+"maj": [
+{
+"d": "2026-12-28",
+"t": "regle",
+"x": "Le sursis n'est plus révoqué que si la personne cesse de coopérer."
+}
+],
+"v": 2
 },
 {
 "id": "k-dopage-6",
@@ -34821,17 +34957,25 @@
 "verso": "Formation de dix membres de l'Agence française de lutte contre le dopage (AFLD), qui prononce les sanctions et peut assortir une suspension d'un sursis pour aide substantielle. Le collège engage les poursuites et valide l'accord de composition administrative.",
 "exemple": "Le collège de l'AFLD poursuit un joueur contrôlé positif ; la commission des sanctions fixe ensuite la durée de la suspension.",
 "piege": "Le collège poursuit, la commission des sanctions sanctionne : ce sont deux organes distincts de l'AFLD.",
-"source": "C. sport, L. 232-7-2, L. 232-22 et L. 232-23-3-2"
+"source": "C. sport, L. 232-7-2, L. 232-22 et L. 232-23-2-1"
 },
 {
 "id": "k-dopage-8",
 "domaine": "dopage",
 "genre": "terme",
 "recto": "Prescription de l'action disciplinaire antidopage",
-"verso": "L'action disciplinaire se prescrit par dix années révolues à compter de la date de la violation. Ce délai est interrompu par tout acte d'instruction ou de poursuite.",
+"verso": "L'action disciplinaire se prescrit par dix années révolues à compter de la date de la violation alléguée. Ce délai est interrompu par tout acte d'instruction ou de poursuite.",
 "exemple": "Un échantillon conservé par l'AFLD est réanalysé huit ans après le match : le joueur peut encore être poursuivi.",
 "piege": "Pendant ces dix ans, l'AFLD peut faire réanalyser les échantillons qu'elle conserve.",
-"source": "C. sport, L. 232-24-1"
+"source": "C. sport, L. 232-24-1",
+"maj": [
+{
+"d": "2026-12-28",
+"t": "precision",
+"x": "Le délai court à compter de la violation alléguée."
+}
+],
+"v": 2
 },
 {
 "id": "k-societes-14",
@@ -37198,33 +37342,33 @@
 "questions": [
 {
 "q": "Quelle est la durée de la suspension qu'il encourt, et existe-t-il un motif d'aggravation ?",
-"c": "2 ans. La durée passe à 4 ans s'il est démontré qu'il a eu l'intention de commettre le manquement.",
-"ref": "L. 232-23-3-3 du Code du sport"
+"c": "2 ans. La durée passe à 4 ans s'il est démontré qu'il a eu l'intention de commettre le manquement. Depuis le 1er janvier 2027 : la durée est de 3 ans, et non de 4, si le sportif établit que les faits étaient sans rapport avec la performance.",
+"ref": "L. 232-23-3-3 du Code du sport (en 2025) ; L. 232-23-3, II, depuis 2027"
 },
 {
 "q": "Il veut apporter son aide aux instances compétentes. Précisez les deux critères de l'aide substantielle.",
 "c": "Divulguer entièrement toutes les informations en sa possession sur des violations, et collaborer pleinement à l'enquête, le cas échéant en témoignant.",
-"ref": "L. 230-4 du Code du sport"
+"ref": "L. 230-4 du Code du sport (en 2025) ; Code mondial antidopage, appendice 1, et L. 230-7 depuis 2027"
 },
 {
 "q": "La suspension peut être assortie du sursis en cas d'aide substantielle. Quel niveau ce sursis peut-il atteindre ?",
 "c": "Jusqu'aux trois quarts de la durée de la suspension prononcée.",
-"ref": "L. 232-23-3-2 du Code du sport"
+"ref": "L. 232-23-3-2 du Code du sport (en 2025) ; L. 232-23-2-1, I, depuis 2027"
 },
 {
 "q": "En fonction de quels critères ce sursis peut-il être prononcé ? Citez les deux critères prévus.",
-"c": "La gravité de la violation commise et l'importance de l'aide apportée.",
-"ref": "L. 232-23-3-2 du Code du sport"
+"c": "La gravité de la violation commise et l'importance de l'aide apportée. Depuis le 1er janvier 2027 : un seul critère, la valeur de l'aide substantielle fournie.",
+"ref": "L. 232-23-3-2 du Code du sport (en 2025) ; L. 232-23-2-1, I, depuis 2027"
 },
 {
 "q": "Quelle instance de l'AFLD est compétente pour assortir la sanction d'un sursis ?",
 "c": "La commission des sanctions. Le collège n'intervient qu'en cas d'accord de composition administrative, ce qui n'est pas le cas ici.",
-"ref": "L. 232-23-3-2 du Code du sport"
+"ref": "L. 232-23-3-2 du Code du sport (en 2025) ; L. 232-23-2 et L. 232-23-2-1 depuis 2027"
 },
 {
 "q": "Quelles sont les deux raisons qui pourraient conduire à révoquer ce sursis ?",
-"c": "Une nouvelle violation dans les dix ans suivant le prononcé de la sanction, ou le fait de cesser de coopérer ou de transmettre les informations promises.",
-"ref": "L. 232-23-3-2, II, du Code du sport"
+"c": "Une nouvelle violation dans les dix ans suivant le prononcé de la sanction, ou le fait de cesser de coopérer ou de transmettre les informations promises. Depuis le 1er janvier 2027 : une seule raison est citée, l'arrêt de la coopération ou de la transmission des informations.",
+"ref": "L. 232-23-3-2, II, du Code du sport (en 2025) ; L. 232-23-2-1, IV, depuis 2027"
 }
 ]
 },
@@ -37564,6 +37708,60 @@
 "examen": true
 },
 {
+"id": "n-dopage-abus",
+"d": "2026-12-28",
+"vigueur": "2027-01-01",
+"titre": "Dopage : de nouvelles durées de suspension",
+"avant": "4 ans ou 2 ans selon la substance et l'intention. Substance d'abus hors compétition : 3 mois, ramenés à 1 mois avec un traitement.",
+"maintenant": "4 ans et 2 ans restent la base, avec une durée intermédiaire de 3 ans : l'intention est démontrée ou n'est pas écartée, mais le sportif établit que les faits sont sans rapport avec la performance. Substance d'abus hors compétition, sans rapport avec la performance : 2 mois (C. sport, L. 232-23-3).",
+"source": "Ordonnance n° 2026-1206 du 17 décembre 2026",
+"questions": [
+"dop-03",
+"dop-01",
+"dop-02"
+],
+"cartes": [
+"k-dopage-1",
+"k-dopage-2"
+],
+"genre": "droit",
+"examen": true
+},
+{
+"id": "n-dopage-aide",
+"d": "2026-12-28",
+"vigueur": "2027-01-01",
+"titre": "Dopage : le sursis pour aide substantielle",
+"avant": "Sursis fixé selon la gravité de la violation et l'importance de l'aide ; révoqué en cas de nouvelle violation dans les dix ans ou d'arrêt de la coopération.",
+"maintenant": "Sursis fixé selon la seule valeur de l'aide, toujours jusqu'aux trois quarts de la suspension ; révoqué si la personne cesse de coopérer (C. sport, L. 232-23-2-1). L'annale 2025 donne les anciennes réponses.",
+"source": "Ordonnance n° 2026-1206 du 17 décembre 2026",
+"questions": [
+"dop-15",
+"dop-08"
+],
+"cartes": [
+"k-dopage-4",
+"k-dopage-5"
+],
+"genre": "droit",
+"examen": true
+},
+{
+"id": "n-salaire-d-2027",
+"d": "2026-12-28",
+"vigueur": "2027-01-01",
+"titre": "Entraîneur classe D : le minimum pour 2027",
+"avant": "43 308,35 € brut annuel au 1er janvier 2026.",
+"maintenant": "43 957,98 € brut annuel au 1er janvier 2027 (convention collective du sport, avenant n° 224 du 30 septembre 2026, étendu le 10 décembre 2026).",
+"source": "Avenant n° 224 du 30 septembre 2026",
+"questions": [
+"an23-q06"
+],
+"cartes": [],
+"genre": "droit",
+"examen": true
+},
+{
 "id": "n-l222-8",
 "d": "2026-11-14",
 "vigueur": "2028-01-01",
@@ -37722,7 +37920,7 @@
 "d": "2026-11-20",
 "genre": "appli",
 "titre": "Le dopage devient le module 10, en leçons",
-"texte": "Le dopage est au programme officiel de l'épreuve générale et est tombé en cas pratique en 2025 : il devient un module à part entière, avec 9 leçons de 5 minutes, de la liste des interdictions aux sanctions de l'entourage du sportif. Les leçons suivent le Code du sport et signalent les points où le Code mondial antidopage 2027 diffère.",
+"texte": "Le dopage est au programme officiel de l'épreuve générale et est tombé en cas pratique en 2025 : il devient un module à part entière, avec 9 leçons de 5 minutes, de la liste des interdictions aux sanctions de l'entourage du sportif. Les leçons suivent le Code du sport.",
 "erreurs": [],
 "precisions": [],
 "lien": {
@@ -37800,6 +37998,101 @@
 "go": "cards",
 "label": "Voir les billets"
 }
+},
+{
+"id": "n-appli-2026-12-28",
+"d": "2026-12-28",
+"genre": "appli",
+"titre": "Corrections de l'appli",
+"erreurs": [
+{
+"g": "q",
+"id": "dop-03",
+"x": "Substance d'abus : la suspension est de 2 mois, et non plus de 3 mois ramenés à 1.",
+"loi": 1
+},
+{
+"g": "q",
+"id": "dop-08",
+"x": "Le sursis n'est plus révoqué que si la personne cesse de coopérer.",
+"loi": 1
+},
+{
+"g": "q",
+"id": "dop-15",
+"x": "Le sursis dépend de la seule valeur de l'aide substantielle.",
+"loi": 1
+},
+{
+"g": "k",
+"id": "k-dopage-4",
+"x": "Le sursis dépend de la seule valeur de l'aide substantielle.",
+"loi": 1
+},
+{
+"g": "k",
+"id": "k-dopage-5",
+"x": "Le sursis n'est plus révoqué que si la personne cesse de coopérer.",
+"loi": 1
+}
+],
+"precisions": [
+{
+"g": "q",
+"id": "dop-01",
+"x": "La durée intermédiaire de 3 ans est ajoutée ; 4 ans et 2 ans restent la base."
+},
+{
+"g": "q",
+"id": "dop-02",
+"x": "La durée intermédiaire de 3 ans est ajoutée ; 2 ans et 4 ans restent la base."
+},
+{
+"g": "q",
+"id": "dop-05",
+"x": "La définition vient désormais du Code mondial antidopage, sans changer."
+},
+{
+"g": "q",
+"id": "dop-06",
+"x": "Le sursis de 15 % pour des informations utiles est ajouté."
+},
+{
+"g": "q",
+"id": "dop-07",
+"x": "Le minimum de 16 ans, sans aide substantielle, est ajouté."
+},
+{
+"g": "q",
+"id": "dop-10",
+"x": "Les numéros d'articles sont mis à jour."
+},
+{
+"g": "q",
+"id": "dop-13",
+"x": "Le délai court à compter de la violation alléguée."
+},
+{
+"g": "q",
+"id": "an23-q06",
+"x": "Le montant au 1er janvier 2027 (43 957,98 €) est ajouté."
+},
+{
+"g": "k",
+"id": "k-dopage-1",
+"x": "La durée intermédiaire de 3 ans est ajoutée."
+},
+{
+"g": "k",
+"id": "k-dopage-2",
+"x": "La durée intermédiaire de 3 ans est ajoutée."
+},
+{
+"g": "k",
+"id": "k-dopage-8",
+"x": "Le délai court à compter de la violation alléguée."
+}
+]
 },
 {
 "id": "n-appli-2026-11-20",
@@ -47357,7 +47650,7 @@
 ],
 [
 "Fédérations, ligues, clubs",
-"Donnent à l'AFLD les informations utiles. Les fédérations lui signalent les manquements qu'elles découvrent."
+"Donnent à l'AFLD les informations utiles. Les fédérations coopèrent avec elle et lui signalent les manquements qu'elles découvrent."
 ]
 ]
 },
@@ -47374,10 +47667,11 @@
 "reponse": "Oui. Hugo participe à une manifestation organisée par une fédération agréée : il est un sportif au sens du Code du sport, donc l'AFLD peut le contrôler. Les sanctions pour dopage sont prononcées, en principe, par la commission des sanctions de l'AFLD, pas par la fédération.",
 "sources": [
 "C. sport, L. 230-3 (définition du sportif)",
-"C. sport, L. 232-5 (missions de l'AFLD, contrôles pendant les manifestations des fédérations agréées)",
+"C. sport, L. 232-5 (missions de l'AFLD)",
+"C. sport, L. 232-11 (contrôles pendant les manifestations des fédérations agréées)",
 "C. sport, L. 232-6 et L. 232-7-2 (collège de 9 membres, commission des sanctions de 10 membres)",
 "C. sport, L. 232-22 et L. 232-23 (poursuites par le collège, sanctions par la commission des sanctions)",
-"C. sport, L. 232-10-2 (signalement des manquements)",
+"C. sport, L. 232-1, L. 232-2 et L. 232-2-1 (coopération des fédérations, informations, signalement des manquements)",
 "C. sport, L. 230-1 (rôle du ministre chargé des sports)"
 ],
 "questions": [
@@ -47453,7 +47747,7 @@
 "Liste des interdictions 2027, S0 à S9, M1 à M3 et P1",
 "Liste des interdictions 2027, S8 (le cannabidiol n'est pas interdit)",
 "Code mondial antidopage 2027, art. 4.2.2 (substances spécifiées, cité dans la Liste)",
-"C. sport, L. 232-23-3-3 (durées de base selon la nature de la substance)"
+"C. sport, L. 232-23-3 et L. 232-23-3-3 (durées de base selon la nature de la substance)"
 ],
 "questions": [
 "dop-l02-q1",
@@ -47472,7 +47766,7 @@
 "blocs": [
 {
 "t": "p",
-"x": "L'autorisation d'usage à des fins thérapeutiques (AUT) permet à un sportif malade d'utiliser une substance ou une méthode interdite pour se soigner. Un traitement conforme à une AUT ne donne lieu ni à sanction disciplinaire ni à sanction pénale. Une ordonnance seule ne suffit pas."
+"x": "L'autorisation d'usage à des fins thérapeutiques (AUT) permet à un sportif malade d'utiliser une substance ou une méthode interdite pour se soigner. Il n'y a pas de violation quand les faits sont compatibles avec une AUT. Une ordonnance seule ne suffit pas."
 },
 {
 "t": "h",
@@ -47482,7 +47776,7 @@
 "t": "list",
 "items": [
 "À chaque consultation qui donne lieu à une prescription, le sportif fait état de sa qualité de sportif.",
-"Il adresse sa demande à l'AFLD, avec le formulaire signé par son médecin traitant et son dossier médical. Il faut une demande par maladie.",
+"Il adresse sa demande à l'AFLD (à sa fédération internationale s'il est de niveau international), avec le formulaire signé par son médecin traitant et son dossier médical. Il faut une demande par maladie, auprès d'une seule organisation antidopage.",
 "L'AFLD décide après l'avis conforme d'un comité d'au moins trois médecins. Avis conforme : l'AFLD doit le suivre."
 ]
 },
@@ -47493,27 +47787,28 @@
 {
 "t": "list",
 "items": [
-"La substance est nécessaire au traitement d'une affection médicale dont le diagnostic est étayé par des preuves cliniques pertinentes.",
+"Le sportif a une affection médicale dont le diagnostic est étayé par des preuves cliniques pertinentes, et la substance en est un traitement indiqué.",
 "Elle n'améliore pas la performance au-delà du retour à l'état de santé normal.",
-"Il n'existe aucune alternative autorisée et raisonnable.",
+"Il n'existe aucune alternative thérapeutique autorisée et raisonnable.",
 "Le besoin n'est pas la conséquence d'un usage antérieur sans AUT."
 ]
 },
 {
 "t": "p",
-"x": "L'AUT prend effet à la date de sa notification, avec des exceptions comme l'urgence. Elle indique la substance, la dose et sa durée, puis expire seule. Lors d'un contrôle, le sportif peut faire état de son AUT ou de sa demande."
+"x": "L'AUT prend effet à la date de sa notification, avec des exceptions comme l'urgence. Elle indique la substance, la dose et sa durée, de dix ans au plus, puis expire seule. Lors d'un contrôle, le sportif peut faire état de son AUT ou de sa demande."
 }
 ],
 "piege": "Le médecin prescrit, mais c'est l'AFLD qui accorde l'AUT : une ordonnance ne la remplace pas, et l'AUT prend effet en principe à sa notification, pas avant.",
 "reponse": "Non : une ordonnance ne suffit pas pour utiliser une substance interdite. Samir doit obtenir une AUT, que l'AFLD accorde après l'avis conforme d'un comité de médecins. Sans AUT, son traitement n'est pas couvert et la présence de la substance peut être sanctionnée.",
 "sources": [
-"C. sport, L. 232-2 (qualité de sportif, demande à l'AFLD, effet de l'AUT, comité d'au moins trois médecins)",
-"C. sport, L. 232-2-1 (date d'effet de l'AUT, effet rétroactif dans certains cas)",
-"C. sport, D. 232-72 (les quatre conditions)",
-"C. sport, D. 232-73 (contenu de la demande, une demande par pathologie)",
-"C. sport, D. 232-76 et D. 232-77 (comité, contenu et durée de l'AUT)",
+"C. sport, L. 232-10-4 (qualité de sportif, demande à l'AFLD)",
+"C. sport, L. 232-10-5 (les quatre conditions)",
+"C. sport, L. 232-10-7 (date d'effet de l'AUT, effet rétroactif dans certains cas)",
+"C. sport, L. 232-10-8 et R. 232-43 (comité d'au moins trois médecins, avis conforme)",
+"C. sport, R. 232-42 (contenu de la demande, une demande par pathologie)",
+"C. sport, R. 232-43-1 (contenu et durée de l'AUT)",
 "C. sport, R. 232-49 (le sportif peut faire état d'une AUT lors du contrôle)",
-"C. sport, L. 232-9, dernier alinéa et II (les interdictions ne s'appliquent pas en cas d'AUT)"
+"C. sport, L. 232-9, dernier alinéa et II (pas de violation en cas d'AUT)"
 ],
 "questions": [
 "dop-10",
@@ -47532,7 +47827,7 @@
 "blocs": [
 {
 "t": "p",
-"x": "Les contrôles sont diligentés par l'AFLD. Ils sont réalisés par des personnes qu'elle agrée et qui sont assermentées, c'est-à-dire qui ont prêté serment. Le contrôle est notifié au sportif. Il peut avoir lieu sur un lieu d'entraînement ou de compétition, et même au domicile du sportif. Dans ces lieux, les contrôleurs n'entrent qu'entre 6 h et 23 h, sauf si le lieu est ouvert au public ou si une compétition ou un entraînement est en cours."
+"x": "Les contrôles sont diligentés par l'AFLD. Ils sont réalisés notamment par des personnes qu'elle agrée et qui sont assermentées, c'est-à-dire qui ont prêté serment. Le contrôle est notifié au sportif. Il peut avoir lieu sur un lieu d'entraînement ou de compétition, et même au domicile du sportif. Dans ces lieux, les contrôleurs n'entrent qu'entre 6 h et 23 h, sauf si le lieu est ouvert au public ou si une compétition ou un entraînement est en cours."
 },
 {
 "t": "h",
@@ -47543,7 +47838,7 @@
 "items": [
 "Le sportif assiste à toutes les opérations. Un procès-verbal est signé, et le sportif en reçoit un double.",
 "L'échantillon A est analysé. L'échantillon B est conservé : sa contre-analyse est de droit à la demande du sportif, à ses frais.",
-"Se soustraire au prélèvement, ou le refuser sans justification, est une violation.",
+"Se soustraire au prélèvement, le refuser ou ne pas s'y soumettre sans justification valable est une violation.",
 "Le laboratoire accrédité par l'AMA peut, si les autres techniques ne suffisent pas, comparer des empreintes génétiques, notamment pour rechercher une administration de sang homologue, une substitution d'échantillons ou une manipulation génétique."
 ]
 },
@@ -47553,13 +47848,13 @@
 },
 {
 "t": "p",
-"x": "Le groupe cible est une liste de sportifs désignés chaque année par l'AFLD, par exemple des sportifs de haut niveau ou des professionnels licenciés d'une fédération agréée. Ils doivent donner des renseignements précis et à jour sur leur localisation, c'est-à-dire sur l'endroit où ils se trouvent, pour permettre les contrôles. Trois manquements à ces obligations sur une période continue de 12 mois sont une violation."
+"x": "Le groupe cible est une liste de sportifs désignés par l'AFLD pour un an au plus, renouvelable, par exemple des sportifs de haut niveau, des membres d'une équipe nationale ou des professionnels. Ils doivent donner des renseignements précis et à jour sur leur localisation, c'est-à-dire sur l'endroit où ils se trouvent, pour permettre les contrôles. Trois manquements à ces obligations sur une période continue de 12 mois sont une violation."
 }
 ],
 "piege": "Pour compter les trois manquements, on prend aussi ceux constatés par d'autres organisations antidopage signataires du Code mondial, pas seulement ceux constatés par l'AFLD.",
 "reponse": "Oui. Trois manquements aux obligations de localisation sur une période continue de douze mois sont une violation : ici, cinq mois séparent le premier du troisième. Paul peut donc être sanctionné par la commission des sanctions de l'AFLD.",
 "sources": [
-"C. sport, L. 232-11 et L. 232-12 (personnes habilitées, procès-verbal, double remis au sportif)",
+"C. sport, L. 232-11, L. 232-11-3 et L. 232-12 (contrôles, personnes habilitées, procès-verbal, double remis au sportif)",
 "C. sport, L. 232-12-2 (empreintes génétiques, information préalable de la personne contrôlée)",
 "C. sport, L. 232-13-1, L. 232-13-2 et L. 232-14 (lieux de contrôle, notification, horaires de 6 h à 23 h)",
 "C. sport, L. 232-9-2 (se soustraire au prélèvement)",
@@ -47579,7 +47874,7 @@
 "dop-l05": {
 "minutes": 5,
 "situation": {
-"texte": "Après un match de championnat, le contrôle de Karim, joueur senior, révèle une substance interdite dans son échantillon. Hugo assure qu'il l'a prise sans le savoir, dans la boisson d'un coéquipier. L'AFLD n'a aucune preuve qu'il a voulu se doper.",
+"texte": "Après un match de championnat, le contrôle de Karim, joueur senior, révèle une substance interdite dans son échantillon. Karim assure qu'il l'a prise sans le savoir, dans la boisson d'un coéquipier. L'AFLD n'a aucune preuve qu'il a voulu se doper.",
 "question": "La violation est-elle quand même établie ?"
 },
 "blocs": [
@@ -47646,17 +47941,17 @@
 }
 ],
 "piege": "La violation de présence est établie sans preuve d'intention ou de faute : l'intention ne joue que sur la durée de la suspension, pas sur l'existence de la violation.",
-"reponse": "Oui : la présence d'une substance interdite dans l'échantillon d'Hugo suffit à établir la violation, car l'AFLD n'a pas à prouver l'intention, la faute ou la négligence. L'explication d'Hugo pourra seulement compter pour la sanction.",
+"reponse": "Oui : la présence d'une substance interdite dans l'échantillon de Karim suffit à établir la violation, car l'AFLD n'a pas à prouver l'intention, la faute ou la négligence. L'explication de Karim pourra seulement compter pour la sanction.",
 "sources": [
 "C. sport, L. 232-9, I et II (présence, possession, usage)",
 "C. sport, L. 232-9-1 (association interdite)",
 "C. sport, L. 232-9-2 (prélèvement)",
 "C. sport, L. 232-9-3 (localisation)",
 "C. sport, L. 232-10 (administration, possession par l'encadrement, trafic, falsification)",
-"C. sport, L. 232-10-3 (complicité) et L. 232-10-4 (intimidation, représailles)",
-"C. sport, L. 232-17 (non-respect d'une suspension)",
-"C. sport, L. 230-5 (tentative) et L. 230-7 (définitions)",
-"Code mondial antidopage 2027, art. 2.1 à 2.11 et annexe 1 (personnel d'encadrement)"
+"C. sport, L. 232-10-1 (complicité) et L. 232-10-2 (intimidation, représailles)",
+"C. sport, L. 232-10-3 (non-respect d'une suspension)",
+"C. sport, L. 230-7 (définitions, par renvoi au Code mondial)",
+"Code mondial antidopage 2027, art. 2 et appendice 1 (tentative, personnel d'encadrement)"
 ],
 "questions": [
 "dop-09",
@@ -47675,7 +47970,7 @@
 "blocs": [
 {
 "t": "p",
-"x": "La durée de base de la suspension dépend de la violation, de la nature de la substance et de l'intention. Ces durées sont celles du Code du sport, qui fait foi en France. Le Code mondial antidopage 2027 diffère sur certains points : par exemple, 2 mois au lieu de 3 pour une première violation avec une substance d'abus."
+"x": "La durée de base de la suspension dépend de la violation, de la nature de la substance et de l'intention. Ces durées sont celles du Code du sport en vigueur depuis le 1er janvier 2027, aligné sur le Code mondial antidopage 2027."
 },
 {
 "t": "table",
@@ -47685,16 +47980,20 @@
 ],
 "rows": [
 [
-"Présence, usage ou possession d'une substance non spécifiée",
-"4 ans, ramenés à 2 ans si le sportif démontre l'absence d'intention"
+"Présence ou usage d'une substance non spécifiée",
+"4 ans. 2 ans si le sportif établit l'absence d'intention et comment la substance est entrée dans son corps. 3 ans s'il établit seulement cette origine et un contexte sans rapport avec la performance"
 ],
 [
-"Présence, usage ou possession d'une substance spécifiée",
-"2 ans, portés à 4 ans si l'AFLD démontre l'intention"
+"Présence ou usage d'une substance spécifiée",
+"2 ans. 4 ans si l'AFLD démontre l'intention, ou 3 ans si le sportif établit alors un contexte sans rapport avec la performance"
 ],
 [
 "Substance d'abus, hors compétition, sans rapport avec la performance",
-"3 mois, ramenés à 1 mois avec un traitement approuvé par l'AFLD"
+"2 mois. Nouveau manquement : 4 mois, qui peuvent être ramenés à 2 avec un traitement approuvé par l'AFLD"
+],
+[
+"Substance d'abus, en compétition, sans rapport avec la performance",
+"De 6 mois à 2 ans, selon les circonstances"
 ],
 [
 "Se soustraire au prélèvement, le refuser, falsification",
@@ -47718,25 +48017,26 @@
 "t": "list",
 "items": [
 "Absence de faute ou de négligence démontrée par le sportif : pas de suspension.",
-"Absence de faute ou de négligence significative : pour une substance spécifiée qui n'est pas une substance d'abus, ou issue d'un produit contaminé, d'un avertissement à 2 ans ; pour les autres violations non intentionnelles, une réduction possible jusqu'à la moitié de la durée normale.",
+"Absence de faute ou de négligence significative : pour une substance spécifiée qui n'est pas une substance d'abus, ou issue d'une source contaminée, d'un avertissement à 2 ans ; pour l'absence de soumission au prélèvement, ou la présence, l'usage ou la possession non intentionnels, une réduction possible jusqu'à la moitié de la durée normale. Ces réductions ne jouent pas quand la suspension est de 3 ans, ou de 4 ans pour intention démontrée.",
 "Circonstances aggravantes prouvées par l'AFLD : jusqu'à 2 ans de plus, sauf pour l'administration, le trafic, la complicité et l'intimidation.",
-"Récidive : une deuxième violation dans les 10 ans après la notification de la première alourdit la suspension. La troisième entraîne en principe la suspension définitive."
+"Récidive : une deuxième violation dans les 10 ans qui suivent les faits de la première alourdit la suspension. La troisième entraîne en principe la suspension définitive."
 ]
 },
 {
 "t": "p",
-"x": "La suspension prend effet, en principe, à la date de la décision."
+"x": "La possession a son propre article : 2, 3 ou 4 ans aussi, avec ses propres conditions de preuve, et de 6 mois à 2 ans pour une substance d'abus possédée en compétition sans rapport avec la performance. La suspension prend effet, en principe, à la date de la décision."
 }
 ],
 "piege": "La charge de la preuve s'inverse : pour une substance non spécifiée, c'est le sportif qui doit démontrer l'absence d'intention ; pour une substance spécifiée, c'est l'AFLD qui doit démontrer l'intention.",
 "reponse": "La suspension de base est de 2 ans. Elle peut être réduite d'au plus la moitié, selon le degré de faute de Mehdi, donc jusqu'à 1 an. Rien ne laisse penser à une volonté d'échapper aux contrôles : la réduction n'est donc pas exclue.",
 "sources": [
-"C. sport, L. 232-23-3-3 (substances spécifiées et non spécifiées, substances d'abus)",
+"C. sport, L. 232-23-3 (présence et usage : substances spécifiées, non spécifiées, d'abus)",
+"C. sport, L. 232-23-3-3 (possession)",
 "C. sport, L. 232-23-3-4 (prélèvement, falsification)",
 "C. sport, L. 232-23-3-5 (localisation)",
 "C. sport, L. 232-23-3-6 (administration, trafic)",
 "C. sport, L. 232-23-3-8 (violations multiples)",
-"C. sport, L. 232-23-3-10, I, II et V (absence de faute, réductions, circonstances aggravantes)",
+"C. sport, L. 232-23-3-10, I, II et VI (absence de faute, réductions, circonstances aggravantes)",
 "C. sport, L. 232-23-3-11 (début de la suspension)",
 "Code mondial antidopage 2027, art. 10.2 et 10.3"
 ],
@@ -47752,7 +48052,7 @@
 "dop-l07": {
 "minutes": 5,
 "situation": {
-"texte": "Après un contrôle à la mi-saison, Marc reçoit une lettre recommandée de l'AFLD : son échantillon A contient une substance interdite. Il pense à une erreur et veut faire analyser l'échantillon B.",
+"texte": "Après un contrôle à la mi-saison, Marc reçoit une lettre de l'AFLD : son échantillon A contient une substance interdite. Il pense à une erreur et veut faire analyser l'échantillon B.",
 "question": "De quel délai dispose-t-il, et qui paie l'analyse ?"
 },
 "blocs": [
@@ -47765,7 +48065,7 @@
 "rows": [
 [
 "Information",
-"Le secrétaire général de l'AFLD informe l'intéressé par lettre recommandée : règles présumées violées, faits, sanctions encourues."
+"Le président de l'AFLD informe l'intéressé, par un moyen qui donne une date certaine : règles présumées violées, faits, sanctions encourues, droit de se taire et droit à un conseil."
 ],
 [
 "Échantillon B",
@@ -47777,7 +48077,7 @@
 ],
 [
 "Griefs",
-"Le collège engage les poursuites. Les griefs sont notifiés avec une proposition de composition administrative. L'intéressé a 20 jours pour répondre."
+"Le collège engage les poursuites. Le président notifie les griefs, avec une proposition de composition administrative arrêtée par le collège. L'intéressé a 20 jours pour répondre."
 ],
 [
 "Commission des sanctions",
@@ -47795,7 +48095,7 @@
 },
 {
 "t": "p",
-"x": "C'est un accord : la personne reconnaît la violation, accepte les sanctions proposées et renonce à l'audience. Le collège le valide. Si la suspension encourue est de 4 ans ou plus, l'aveu avec accord de composition administrative dans les 20 jours de la notification des griefs réduit la suspension d'un an, sans cumul avec une autre réduction. Le Code mondial 2027 prévoit 25 % de réduction : en France, c'est le Code du sport qui s'applique."
+"x": "C'est un accord : la personne reconnaît la violation, accepte les sanctions proposées et renonce à l'audience. Le collège le valide. L'accord accepté dans les 20 jours de la notification des griefs réduit d'un quart la suspension proposée. Si elle dépasse 4 ans, la réduction est d'un an. Elle ne joue pas pour une suspension définitive, ni pour une substance d'abus prise hors compétition (2 ou 4 mois). Elle ne se cumule pas avec une autre réduction, sauf le sursis pour aide substantielle ou informations utiles."
 },
 {
 "t": "h",
@@ -47803,7 +48103,7 @@
 },
 {
 "t": "p",
-"x": "Si le résultat d'analyse implique une substance non spécifiée, le président de l'AFLD ordonne sans délai une suspension provisoire, avant la décision. Pour une substance spécifiée, elle est facultative."
+"x": "Si le résultat d'analyse implique une substance non spécifiée, autre qu'une substance d'abus, le président de l'AFLD ordonne sans délai une suspension provisoire, avant la décision. Pour une substance spécifiée ou une substance d'abus, elle est facultative."
 },
 {
 "t": "h",
@@ -47811,16 +48111,16 @@
 },
 {
 "t": "p",
-"x": "L'action disciplinaire se prescrit par 10 ans à compter de la violation. Tout acte d'instruction ou de poursuite interrompt ce délai."
+"x": "L'action disciplinaire se prescrit par 10 ans à compter de la violation alléguée. Tout acte d'instruction ou de poursuite interrompt ce délai."
 }
 ],
 "piege": "Ne confonds pas les délais : 5 jours pour demander l'échantillon B, 15 jours pour les observations, 20 jours pour la composition administrative, 10 ans pour la prescription.",
 "reponse": "Marc a 5 jours à compter de la réception de la lettre pour demander l'analyse de l'échantillon B, par lettre recommandée. Il la paie lui-même. S'il ne demande rien, il est réputé y renoncer, et la présence de la substance est alors regardée comme établie sur l'échantillon A.",
 "sources": [
-"C. sport, L. 232-21-1 et R. 232-88 (information de l'intéressé, délais de 5 et 15 jours)",
+"C. sport, L. 232-21-1 et R. 232-88 (information par le président, droit de se taire, délais de 5 et 15 jours)",
 "C. sport, R. 232-64 (échantillons A et B)",
 "C. sport, L. 232-22 et R. 232-89 (poursuites, composition administrative, délai de 20 jours)",
-"C. sport, L. 232-23-3-10, III (réduction d'un an)",
+"C. sport, L. 232-23-3-10, IV (réduction d'un quart, ou d'un an)",
 "C. sport, L. 232-23-4 et R. 232-88-1 (suspension provisoire)",
 "C. sport, L. 232-23-6 et R. 232-97 (décision motivée, publication)",
 "C. sport, L. 232-24 et R. 232-98 (recours devant le Conseil d'État, délai d'un mois)",
@@ -47844,7 +48144,7 @@
 "blocs": [
 {
 "t": "p",
-"x": "L'aide substantielle est une aide apportée à la lutte contre le dopage par une personne qui a elle-même commis une violation. Elle suppose deux conditions cumulatives :"
+"x": "L'aide substantielle est une aide apportée à la lutte contre le dopage par une personne qui a elle-même commis une violation. Le Code du sport renvoie à la définition du Code mondial antidopage. Elle suppose deux conditions cumulatives :"
 },
 {
 "t": "list",
@@ -47873,12 +48173,16 @@
 "Trois quarts de la durée de la suspension"
 ],
 [
-"Critères",
-"Gravité de la violation et importance de l'aide"
+"Critère",
+"Un seul critère : la valeur de l'aide substantielle"
+],
+[
+"Informations utiles, sans aide substantielle",
+"15 % de la durée au plus ; pour une suspension définitive, au moins 16 ans sans sursis"
 ],
 [
 "Suspension définitive",
-"En principe, au moins 8 ans sans sursis"
+"Au moins 8 ans sans sursis"
 ],
 [
 "Cas exceptionnel",
@@ -47896,18 +48200,19 @@
 },
 {
 "t": "p",
-"x": "À la demande du collège, la commission des sanctions peut révoquer le sursis si la personne commet une nouvelle violation dans les 10 ans qui suivent le prononcé de la sanction, ou si elle cesse de coopérer ou de transmettre les informations promises."
+"x": "À la demande du collège, la commission des sanctions peut révoquer le sursis si la personne cesse de coopérer ou de transmettre les informations promises. Avant le 1er janvier 2027, une nouvelle violation dans les 10 ans était une seconde cause : c'est la réponse de l'annale 2025."
 }
 ],
 "piege": "Le sursis est limité aux trois quarts de la suspension, et une suspension définitive laisse, en principe, au moins 8 ans fermes : l'aide substantielle n'efface pas la sanction.",
-"reponse": "Oui. Sa déclaration écrite signée et sa collaboration à l'enquête permettent de poursuivre une autre personne : c'est une aide substantielle. La commission des sanctions peut lui accorder un sursis jusqu'aux trois quarts de 4 ans, soit 3 ans, selon la gravité de la violation et l'importance de l'aide.",
+"reponse": "Oui. Sa déclaration écrite signée et sa collaboration à l'enquête permettent de poursuivre une autre personne : c'est une aide substantielle. La commission des sanctions peut lui accorder un sursis jusqu'aux trois quarts de 4 ans, soit 3 ans, selon la valeur de son aide.",
 "sources": [
-"C. sport, L. 230-4 (définition de l'aide substantielle)",
-"C. sport, L. 232-23-3-2, I (sursis, trois quarts, 8 ans, cas exceptionnel)",
-"C. sport, L. 232-23-3-2, II (révocation du sursis)",
+"C. sport, L. 230-7 et Code mondial antidopage 2027, appendice 1 (définition de l'aide substantielle)",
+"C. sport, L. 232-23-2 et L. 232-23-2-1, I (sursis, trois quarts, 15 %, 8 ans et 16 ans)",
+"C. sport, L. 232-23-2-1, III (cas exceptionnel)",
+"C. sport, L. 232-23-2-1, IV (révocation du sursis)",
 "C. sport, L. 232-22 (accord de composition administrative)",
 "C. sport, R. 232-88, 9° (information sur l'aide substantielle)",
-"Code mondial antidopage 2027, art. 10.7.3"
+"Code mondial antidopage 2027, art. 10.7.3 et 10.7.4"
 ],
 "questions": [
 "dop-06",
@@ -47927,7 +48232,7 @@
 "blocs": [
 {
 "t": "p",
-"x": "Les règles antidopage visent aussi l'entourage du sportif. Le personnel d'encadrement comprend tout entraîneur, soigneur, directeur sportif, agent, personnel médical, parent ou autre personne qui travaille avec un sportif. Un agent sportif qui travaille avec un sportif est donc concerné : l'agent figure dans la définition de l'annexe 1 du Code mondial, à laquelle renvoie le Code du sport."
+"x": "Les règles antidopage visent aussi l'entourage du sportif. Le personnel d'encadrement comprend tout entraîneur, soigneur, directeur sportif, agent, personnel médical, parent ou autre personne qui travaille avec un sportif. Un agent sportif qui travaille avec un sportif est donc concerné : l'agent figure dans la définition de l'appendice 1 du Code mondial, à laquelle renvoie le Code du sport."
 },
 {
 "t": "table",
@@ -47938,11 +48243,11 @@
 "rows": [
 [
 "Administration (fournir, faciliter l'usage) ou trafic, ou tentative",
-"4 ans au minimum, jusqu'à la suspension définitive. Un membre du personnel d'encadrement encourt la suspension définitive, sauf si la substance est spécifiée"
+"4 ans au minimum, jusqu'à la suspension définitive. Si un mineur ou une personne protégée est impliqué, le membre du personnel d'encadrement encourt la suspension définitive, sauf si la substance est spécifiée"
 ],
 [
 "Complicité (assistance, incitation, dissimulation), intimidation ou représailles",
-"De 2 ans à la suspension définitive (le Code mondial 2027 prévoit au moins 4 ans si la violation implique un mineur ou une personne protégée ; en France, c'est le Code du sport qui s'applique)"
+"De 2 ans à la suspension définitive. La complicité est sanctionnée d'au moins 4 ans si elle implique un mineur ou une personne protégée"
 ],
 [
 "Association interdite",
@@ -47960,7 +48265,7 @@
 },
 {
 "t": "p",
-"x": "Un sportif, ou toute autre personne, ne doit pas recourir à titre professionnel ou sportif aux services d'un membre du personnel d'encadrement sanctionné pour dopage, pendant sa sanction. L'AFLD doit prouver que la personne connaissait ce statut. Si elle y parvient, il revient à la personne de démontrer que le recours à ces services n'avait pas de caractère professionnel ou sportif, ou ne pouvait pas être évité."
+"x": "Un sportif, ou toute autre personne, ne doit pas recourir à titre professionnel ou sportif aux services d'un membre du personnel d'encadrement sanctionné pour dopage, pendant sa sanction (et pendant six ans au moins si elle est pénale ou professionnelle). L'AFLD doit prouver que la personne connaissait ce statut. Si elle y parvient, il revient à la personne de démontrer que le recours à ces services n'avait pas de caractère professionnel ou sportif, ou ne pouvait pas être évité."
 },
 {
 "t": "h",
@@ -47976,17 +48281,17 @@
 }
 ],
 "piege": "L'association interdite ne vise pas seulement le sportif : toute personne qui recourt aux services d'un encadrant sanctionné, en connaissant son statut, peut être sanctionnée.",
-"reponse": "Yanis commet une administration : il fournit à un sportif une substance interdite. Comme membre du personnel d'encadrement, il encourt la suspension définitive, car la substance n'est pas spécifiée. La cession ou l'offre de produits interdits à des sportifs, sans raison médicale dûment justifiée, est aussi un délit, puni de 5 ans de prison et de 75 000 € d'amende. La situation n'indique aucune circonstance aggravante (mineur, bande organisée, autorité sur le sportif) : les peines de 7 ans et 150 000 € ne sont pas retenues ici.",
+"reponse": "Yanis commet une administration : il fournit à un sportif une substance interdite. Il encourt une suspension de 4 ans au minimum, jusqu'à la suspension définitive, selon la gravité. Si Tom était mineur ou protégé, Yanis, membre du personnel d'encadrement, encourrait la suspension définitive, car la substance n'est pas spécifiée. La cession ou l'offre de produits interdits à des sportifs, sans raison médicale dûment justifiée, est aussi un délit, puni de 5 ans de prison et de 75 000 € d'amende. La situation n'indique aucune circonstance aggravante (mineur, bande organisée, autorité sur le sportif) : les peines de 7 ans et 150 000 € ne sont pas retenues ici.",
 "sources": [
 "C. sport, L. 232-10, 1°, 2°, 3° et 4° (administration, possession par l'encadrement, trafic, falsification)",
 "C. sport, L. 232-9-1 (association interdite)",
-"C. sport, L. 232-10-2 (collaboration et signalement)",
-"C. sport, L. 232-10-3 et L. 232-10-4 (complicité, intimidation, représailles)",
+"C. sport, L. 232-2-1 et L. 232-2-2 (signalement et collaboration)",
+"C. sport, L. 232-10-1 et L. 232-10-2 (complicité, intimidation, représailles)",
 "C. sport, L. 232-23-3-4, L. 232-23-3-6, L. 232-23-3-7 et L. 232-23-3-9 (durées de suspension)",
-"C. sport, L. 232-23, I (sanction pécuniaire, suspension des fonctions d'encadrement)",
+"C. sport, L. 232-23 (sanction pécuniaire, suspension des fonctions d'encadrement)",
 "C. sport, L. 232-26, II (peines pénales)",
-"C. sport, L. 230-4 (aide substantielle)",
-"Code mondial antidopage 2027, art. 2.7 à 2.10, 10.3.3 à 10.3.5 et annexe 1 (personnel d'encadrement)"
+"C. sport, L. 230-7 (définitions, par renvoi au Code mondial)",
+"Code mondial antidopage 2027, art. 2.7 à 2.10, 10.3.3 à 10.3.5 et appendice 1 (personnel d'encadrement)"
 ],
 "questions": [
 "dop-05",

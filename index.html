@@ -2587,11 +2587,11 @@ body.has-arb #app::after { content: ""; display: block; height: 64px; }
     if (n.genre === "appli") {
       const qs = n.erreurs.filter((e) => e.g === "q" && C.q(e.id)).map((e) => e.id), ks = n.erreurs.filter((e) => e.g === "k").map((e) => e.id);
       return `<article class="news-item">${meta(`<span>${icon("refresh")}Publié le ${esc(frDate(n.d))}</span>`)}
-        <h3>${n.erreurs.length ? `${n.erreurs.length} erreur${n.erreurs.length > 1 ? "s" : ""} corrigée${n.erreurs.length > 1 ? "s" : ""}` : "Aucune erreur, des précisions"}</h3>
+        <h3>${!n.erreurs.length ? "Aucune erreur, des précisions" : n.erreurs.every((e) => e.loi) ? `La loi a changé : ${n.erreurs.length} mise${n.erreurs.length > 1 ? "s" : ""} à jour` : `${n.erreurs.length} erreur${n.erreurs.length > 1 ? "s" : ""} corrigée${n.erreurs.length > 1 ? "s" : ""}`}</h3>
         ${n.erreurs.length ? `<ul class="news-fix">${n.erreurs.map((e) => `<li>${esc(e.x)}</li>`).join("")}</ul>` : ""}
         ${n.precisions.length ? `<details><summary>${n.precisions.length} précision${n.precisions.length > 1 ? "s" : ""} : ce que tu as appris reste juste</summary><ul class="news-fix">${n.precisions.map((e) => `<li>${esc(e.x)}</li>`).join("")}</ul></details>` : ""}
-        <div class="news-acts">${qs.length ? `<button class="link-btn" data-act="news-q" data-param="${n.id}">${icon("play")}Revoir ${qs.length > 1 ? `les ${qs.length} questions corrigées` : "la question corrigée"}</button>` : ""}
-        ${ks.length ? `<button class="link-btn" data-act="news-k" data-param="${n.id}">${icon("refresh")}Revoir ${ks.length > 1 ? `les ${ks.length} billets corrigés` : "le billet corrigé"}</button>` : ""}</div>
+        <div class="news-acts">${qs.length ? `<button class="link-btn" data-act="news-q" data-param="${n.id}">${icon("play")}Revoir ${qs.length > 1 ? `les ${qs.length} questions ${n.erreurs.every((e) => e.loi) ? "mises à jour" : "corrigées"}` : `la question ${n.erreurs.every((e) => e.loi) ? "mise à jour" : "corrigée"}`}</button>` : ""}
+        ${ks.length ? `<button class="link-btn" data-act="news-k" data-param="${n.id}">${icon("refresh")}Revoir ${ks.length > 1 ? `les ${ks.length} billets ${n.erreurs.every((e) => e.loi) ? "mis à jour" : "corrigés"}` : `le billet ${n.erreurs.every((e) => e.loi) ? "mis à jour" : "corrigé"}`}</button>` : ""}</div>
       </article>`;
     }
     const later = n.vigueur > today();
@@ -3485,7 +3485,7 @@ body.has-arb #app::after { content: ""; display: block; height: 64px; }
   /* ---------- Boot ---------- */
   const CFG = window.EA_CONFIG || {};
   /* ---------- New version notice: GitHub Pages keeps the page in cache for up to 10 minutes ---------- */
-  const BUILD = "0abcaef6c3a9";
+  const BUILD = "dccbe3a8d3db";
   const UPD = { remote: null, last: 0 };
   function updatePaint(allowed) {
     if (allowed !== undefined) UPD.allowed = allowed;
